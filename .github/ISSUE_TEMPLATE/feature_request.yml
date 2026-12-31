@@ -1,0 +1,21 @@
+name: Feature request
+description: Suggest an improvement to Webkul Data Sync for Magento and WooCommerce.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe your store workflow and where you get stuck. Use fictional examples.
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: How should the connector handle this?
+      description: Include the transfer direction and expected outcome in each store, if relevant.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What alternatives have you tried?
+      description: Describe any workarounds and their limitations.

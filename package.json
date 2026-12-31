@@ -1,0 +1,49 @@
+{
+	"name": "webkul-data-sync-for-magento-and-woocommerce",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Webkul Data Sync for Magento and WooCommerce with secure single-store connection settings.",
+	"keywords": [
+		"wordpress",
+		"woocommerce",
+		"magento"
+	],
+	"author": "Webkul",
+	"license": "GPL-2.0-or-later",
+	"engines": {
+		"node": "^22.22.2 || ^24.15.0 || >=26.0.0",
+		"npm": ">=10"
+	},
+	"files": [
+		"webkul-data-sync-for-magento-and-woocommerce.php",
+		"uninstall.php",
+		"readme.txt",
+		"LICENSE",
+		"includes",
+		"build",
+		"languages",
+		"src",
+		"Gruntfile.js",
+		"webpack.config.js",
+		"package.json",
+		"package-lock.json"
+	],
+	"scripts": {
+		"build": "wp-scripts build",
+		"postbuild": "npm run i18n:pot",
+		"zip": "./bin/zip.sh",
+		"start": "wp-scripts start",
+		"lint:js": "wp-scripts lint-js src",
+		"lint:css": "wp-scripts lint-style 'src/**/*.scss'",
+		"i18n:pot": "grunt i18n",
+		"i18n:json": "wp i18n make-json languages --no-purge"
+	},
+	"devDependencies": {
+		"@babel/core": "^7.28.6",
+		"@wordpress/babel-plugin-makepot": "2.1.3",
+		"@wordpress/scripts": "37.1.0",
+		"gettext-parser": "1.4.0",
+		"grunt": "1.6.3",
+		"grunt-wp-i18n": "1.0.3"
+	}
+}

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Webkul support
+    url: https://webkul.uvdesk.com/
+    about: Get help setting up the connector or using the Pro add-on.
+  - name: Private security report
+    url: https://webkul.uvdesk.com/en/customer/create-ticket/
+    about: Contact Webkul privately about security concerns. Follow SECURITY.md and redact sensitive data.

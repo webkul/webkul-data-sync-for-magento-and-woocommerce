@@ -1,0 +1,70 @@
+name: Bug report
+description: Report a problem with Webkul Data Sync for Magento and WooCommerce.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Report security concerns privately to support@webkul.com.** See SECURITY.md.
+        Remove store URLs, credentials, authorization headers and customer data from logs and screenshots.
+  - type: input
+    id: plugin-version
+    attributes:
+      label: Connector version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: workflow
+    attributes:
+      label: Affected workflow
+      options:
+        - Setup or connection
+        - Field, category or attribute mapping
+        - Product import from Magento
+        - Product export to Magento
+        - CMS page import
+        - Image transfer
+        - Linked record deletion
+        - Background jobs or logs
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include the product type, transfer direction and relevant settings.
+      placeholder: |
+        1. Create a simple product with SKU SAMPLE-001 in Magento.
+        2. Open Products > Import Products in the connector.
+        3. Select Import by SKU and enter SAMPLE-001.
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual results
+      description: Describe what you expected and what happened in each store.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      value: |
+        - WordPress version:
+        - WooCommerce version:
+        - Magento version:
+        - PHP version:
+        - HPOS enabled:
+        - Pro add-on version, if active:
+        - Browser and operating system, if relevant:
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Redacted error message or log excerpt
+      description: Include only the relevant lines from the connector logs or browser console.
+      render: text

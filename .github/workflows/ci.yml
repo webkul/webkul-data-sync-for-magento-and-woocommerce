@@ -1,0 +1,59 @@
+name: Connector CI
+
+on:
+  push:
+    branches: [main, dev]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  php:
+    name: PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.0', '8.1', '8.2', '8.3', '8.4', '8.5']
+    steps:
+      - uses: actions/checkout@v6
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+      - name: Check plugin PHP syntax
+        run: |
+          find includes build -name '*.php' -print0 | xargs -0 -n1 php -l
+          php -l webkul-data-sync-for-magento-and-woocommerce.php
+          php -l uninstall.php
+      - name: Test mapping and product imports
+        run: php tests/product-import.php
+
+  package:
+    name: Build and verify release
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - uses: shivammathur/setup-php@v2
+        with:
+          php-version: '8.2'
+          coverage: none
+      - run: npm ci
+      - run: npm run zip
+      - name: Check committed assets
+        run: git diff --exit-code -- build/
+      - name: Verify release contents
+        run: |
+          slug=$(node -p "require('./package.json').name")
+          unzip -Z1 "$slug.zip" > "$RUNNER_TEMP/entries"
+          grep -Fx "$slug/$slug.php" "$RUNNER_TEMP/entries"
+          grep -Fx "$slug/languages/$slug.pot" "$RUNNER_TEMP/entries"
+          if grep -Ei '/(\.github|tests|bin|node_modules)/|\.(po|zip)$|/(CHANGELOG|CODE_OF_CONDUCT|CONTRIBUTING|SECURITY)\.md$' "$RUNNER_TEMP/entries"; then
+            echo "::error::Unexpected files in the release ZIP"
+            exit 1
+          fi

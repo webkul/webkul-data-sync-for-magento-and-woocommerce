@@ -1,0 +1,393 @@
+@use "../styles/import-list-tokens" as *;
+
+// Keep CMS import actions on the admin palette inside the records table.
+.wkmc-app {
+	--wkmc-import-primary: var(--wp-admin-theme-color);
+	--wkmc-import-hover: var(--wp-admin-theme-color-darker-10);
+	--wkmc-import-active: var(--wp-admin-theme-color-darker-20);
+
+	.wkmc-cms-pages .wkmc-import-action {
+		--wp-admin-theme-color: var(--wkmc-import-primary);
+		--wp-admin-theme-color-darker-10: var(--wkmc-import-hover);
+		--wp-admin-theme-color-darker-20: var(--wkmc-import-active);
+	}
+}
+
+// Adapted directly from the sibling GPL Salesforce connector.
+.wkmc-imported-products,
+.wkmc-logs {
+
+	.wkmc-list-table {
+		width: 100%;
+		border-collapse: collapse;
+		font-size: 13px;
+
+		th {
+			text-align: left;
+			font-weight: 600;
+			color: $wkmc-list-text-2;
+			font-size: 12px;
+			text-transform: uppercase;
+			letter-spacing: 0.03em;
+			padding: 10px 12px;
+			border-bottom: 1px solid $wkmc-list-border;
+			background: $wkmc-list-subtle;
+		}
+
+		td {
+			padding: 11px 12px;
+			border-bottom: 1px solid $wkmc-list-border;
+			vertical-align: middle;
+			color: $wkmc-list-text;
+		}
+
+		tr:last-child td {
+			border-bottom: 0;
+		}
+
+		tbody tr:hover td {
+			background: $wkmc-list-subtle;
+		}
+
+		.is-actions {
+			text-align: right;
+			white-space: nowrap;
+
+			.components-button + .components-button {
+				margin-left: 6px;
+			}
+		}
+
+		.components-button.is-link {
+			text-decoration: none;
+		}
+	}
+
+	.wkmc-list-table-wrap {
+		position: relative;
+		overflow-x: auto;
+	}
+
+	.wkmc-list-card {
+		background: $wkmc-list-surface;
+		border: 1px solid $wkmc-list-border;
+		border-radius: $wkmc-list-radius;
+		margin-bottom: 20px;
+
+		&__header {
+			display: flex;
+			align-items: flex-start;
+			justify-content: space-between;
+			gap: 12px;
+			padding: 16px 20px;
+			border-bottom: 1px solid $wkmc-list-border;
+		}
+
+		&__title {
+			margin: 0;
+			font-size: 15px;
+			font-weight: 600;
+			color: $wkmc-list-text;
+			display: flex;
+			align-items: center;
+		}
+
+		&__subtitle {
+			margin: 4px 0 0;
+			color: $wkmc-list-text-2;
+			font-size: 13px;
+		}
+
+		&__actions {
+			display: flex;
+			gap: 8px;
+			flex-wrap: wrap;
+		}
+
+		&__body {
+			padding: 18px 20px;
+		}
+	}
+
+	.wkmc-list-pill {
+		display: inline-flex;
+		align-items: center;
+		gap: 5px;
+		padding: 2px 9px;
+		border-radius: 20px;
+		font-size: 12px;
+		font-weight: 600;
+		line-height: 1.6;
+		background: $wkmc-list-canvas;
+		color: $wkmc-list-text-2;
+		white-space: nowrap;
+
+		&::before {
+			content: "";
+			width: 6px;
+			height: 6px;
+			border-radius: 50%;
+			background: currentcolor;
+		}
+
+		&.is-connected,
+		&.is-success,
+		&.is-synced,
+		&.is-active {
+			background: $wkmc-list-success-soft;
+			color: $wkmc-list-success;
+		}
+
+		&.is-error {
+			background: $wkmc-list-error-soft;
+			color: $wkmc-list-error;
+		}
+
+		&.is-filtered,
+		&.is-skipped,
+		&.is-disconnected {
+			background: $wkmc-list-warning-soft;
+			color: $wkmc-list-warning;
+		}
+	}
+
+	.wkmc-list-empty {
+		text-align: center;
+		padding: 36px 16px;
+		color: $wkmc-list-text-2;
+
+		h3 {
+			margin: 10px 0 4px;
+			color: $wkmc-list-text;
+			font-size: 15px;
+		}
+
+		p {
+			margin: 0 auto 14px;
+			max-width: 420px;
+		}
+	}
+
+	.wkmc-list-loading-state {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		padding: 24px;
+		color: $wkmc-list-text-2;
+	}
+
+	// DataTable: table nav, pagination and Screen Options.
+	.wkmc-list-datatable {
+		min-width: 0;
+	}
+
+	.wkmc-list-tablenav {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 12px;
+		flex-wrap: wrap;
+		min-height: 32px;
+
+		&.is-top {
+			margin-bottom: 10px;
+		}
+
+		&.is-bottom {
+			justify-content: flex-end;
+			margin-top: 12px;
+		}
+
+		&__pages {
+			display: flex;
+			align-items: center;
+			gap: 12px;
+			margin-left: auto;
+			flex-wrap: wrap;
+		}
+
+		&__count {
+			color: $wkmc-list-text-2;
+			font-size: 12.5px;
+			white-space: nowrap;
+		}
+	}
+
+	.wkmc-list-tablenav__pages {
+		margin-left: auto;
+	}
+
+	.wkmc-list-screen-options-toggle.components-button {
+		color: $wkmc-list-text-2;
+		font-size: 12.5px;
+		padding-left: 0;
+		gap: 6px;
+
+		&:hover:not(:disabled) {
+			color: $wkmc-list-text;
+			background: transparent;
+		}
+	}
+
+	.wkmc-list-caret {
+		display: inline-block;
+		width: 6px;
+		height: 6px;
+		border-right: 1.5px solid currentcolor;
+		border-bottom: 1.5px solid currentcolor;
+		transform: translateY(-2px) rotate(45deg);
+		transition: transform 0.12s ease;
+
+		&.is-open {
+			transform: translateY(1px) rotate(-135deg);
+		}
+	}
+
+	.wkmc-list-screen-options {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 16px 40px;
+		padding: 14px 16px;
+		margin-bottom: 14px;
+		background: $wkmc-list-subtle;
+		border: 1px solid $wkmc-list-border;
+		border-radius: $wkmc-list-radius-sm;
+
+		fieldset {
+			margin: 0;
+			padding: 0;
+			border: 0;
+			min-width: 0;
+		}
+
+		legend {
+			padding: 0;
+			margin-bottom: 8px;
+			font-weight: 600;
+			font-size: 13px;
+			color: $wkmc-list-text;
+		}
+
+		&__columns {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 8px 20px;
+		}
+
+		&__perpage {
+			display: flex;
+			align-items: center;
+			gap: 8px;
+			flex-wrap: wrap;
+
+			label {
+				font-size: 13px;
+				color: $wkmc-list-text-2;
+			}
+
+			input[type="number"] {
+				width: 72px;
+				min-height: 30px;
+				border-color: $wkmc-list-border-strong;
+				border-radius: 4px;
+			}
+		}
+
+		&__hint {
+			margin: 6px 0 0;
+			font-size: 12px;
+			color: $wkmc-list-text-3;
+		}
+	}
+
+	.wkmc-list-pager {
+		display: inline-flex;
+		align-items: center;
+		gap: 4px;
+
+		&__btn.components-button {
+			min-width: 30px;
+			justify-content: center;
+			font-size: 15px;
+			line-height: 1;
+		}
+
+		&__current {
+			display: inline-flex;
+			align-items: center;
+			gap: 6px;
+			margin: 0 4px;
+			font-size: 12.5px;
+			color: $wkmc-list-text-2;
+		}
+
+		&__input[type="text"] {
+			width: 3.2em;
+			min-width: 0;
+			min-height: 30px;
+			height: 30px;
+			padding: 0 6px;
+			text-align: center;
+			border: 1px solid $wkmc-list-border-strong;
+			border-radius: 4px;
+			background: $wkmc-list-surface;
+			font-size: 12.5px;
+		}
+	}
+
+	.wkmc-list-toolbar {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 10px;
+		align-items: flex-end;
+		margin-bottom: 16px;
+
+		.components-base-control {
+			min-width: 150px;
+		}
+	}
+
+	.wkmc-list-muted {
+		color: $wkmc-list-text-3;
+	}
+
+	.components-button.is-secondary:not(:disabled) {
+		box-shadow: inset 0 0 0 1px $wkmc-list-border-strong;
+		border-color: $wkmc-list-border-strong;
+		color: $wkmc-list-text;
+
+		&:hover {
+			box-shadow: inset 0 0 0 1px $wkmc-list-text-3;
+			border-color: $wkmc-list-text-3;
+			background: $wkmc-list-subtle;
+		}
+	}
+	--wp-admin-theme-color: #{$wkmc-list-primary};
+	--wp-admin-theme-color--rgb: 44, 95, 138;
+	--wp-admin-theme-color-darker-10: #{$wkmc-list-primary-hover};
+	--wp-admin-theme-color-darker-10--rgb: 35, 77, 112;
+	--wp-admin-theme-color-darker-20: #1a3a55;
+	--wp-admin-theme-color-darker-20--rgb: 26, 58, 85;
+	margin-top: 20px;
+	min-width: 0;
+
+	.wkmc-list-card__header h2 {
+		margin: 0;
+		font-size: 15px;
+	}
+
+	.wkmc-list-card__subtitle {
+		margin: 4px 0 0;
+	}
+}
+
+.wkmc-media-row {
+	margin-top: 6px;
+	font-size: 12px;
+	overflow-wrap: anywhere;
+
+	.components-button.is-link { margin: 0 6px; font-size: inherit; }
+	.components-spinner { width: 14px; height: 14px; margin: 0 4px 0 0; }
+	summary { cursor: pointer; margin-top: 4px; }
+	&__details { margin-top: 6px; max-width: 28rem; }
+}

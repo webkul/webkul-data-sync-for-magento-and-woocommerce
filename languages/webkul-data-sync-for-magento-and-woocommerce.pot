@@ -1,0 +1,5523 @@
+# Copyright (C) 2026 Webkul
+# This file is distributed under the GPL-2.0-or-later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Webkul Data Sync for Magento and WooCommerce 1.0.0\n"
+"Report-Msgid-Bugs-To: "
+"https://wordpress.org/support/plugin/webkul-data-sync-for-magento-and-"
+"woocommerce\n"
+"POT-Creation-Date: 2026-12-31 08:09:56+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2026-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"X-Domain: webkul-data-sync-for-magento-and-woocommerce\n"
+"X-Generator: grunt-wp-i18n 1.0.3\n"
+
+#: includes/accounts/class-account-repository.php:91
+msgid "The connection could not be saved. Please try again."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:107
+#: includes/core/class-settings.php:228 includes/sync/class-product-sync.php:29
+msgid "Another import or connection operation is running. Please retry shortly."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:112
+msgid "Another connection operation is running. Please wait and try again."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:118
+msgid "The connection changed in another request. Reload it before trying again."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:143
+msgid ""
+"Enter an explicit store-view code of up to 32 letters, digits or "
+"underscores, starting with a letter. The all and admin scopes are not "
+"supported."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:146
+msgid "Disconnect the current store before changing its URL or store-view code."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:153
+msgid "Provide all four integration credentials together."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:157
+msgid ""
+"Each integration credential must be present, at most 512 characters, and "
+"contain no whitespace or control characters."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:191
+msgid "Save all four integration credentials before testing the connection."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:205
+msgid "Re-enter the integration credentials before testing."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:247
+msgid "The connection could not be removed. Please try again."
+msgstr ""
+
+#: includes/accounts/class-account-repository.php:256
+msgid ""
+"The connection was removed, but its mapping could not be cleared. Reload "
+"and retry disconnecting."
+msgstr ""
+
+#: includes/admin/class-admin-bootstrap.php:35
+#: src/admin/index.js:26
+msgid "Dashboard"
+msgstr ""
+
+#: includes/admin/class-admin-bootstrap.php:36
+#: src/admin/index.js:56
+msgid "Settings"
+msgstr ""
+
+#: includes/admin/class-admin-bootstrap.php:53
+#: src/admin/index.js:90
+msgid "Pro"
+msgstr ""
+
+#: includes/admin/class-admin-bootstrap.php:59
+msgid "Get Pro"
+msgstr ""
+
+#: includes/admin/class-admin-bootstrap.php:67
+msgid "Activate Pro"
+msgstr ""
+
+#: includes/admin/class-admin-bootstrap.php:79
+msgid "Community support"
+msgstr ""
+
+#: src/admin/index.js:83
+#: src/wizard/index.js:187
+#. Plugin Name of the plugin/theme
+msgid "Webkul Data Sync for Magento and WooCommerce"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:84
+msgid "Magento Connector"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:89
+#: includes/admin/class-admin-menu.php:119
+msgid "Magento setup"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:95
+#: includes/admin/class-admin-menu.php:113
+msgid "You do not have permission to manage this connector."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:99
+msgid ""
+"The connector interface files are missing. Please reinstall a complete "
+"plugin package."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:101
+msgid "Loading Webkul Data Sync for Magento and WooCommerce…"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:101
+msgid "Enable JavaScript to use the connector interface."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:117
+msgid "Loading Magento setup…"
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:117
+msgid "Enable JavaScript to use the setup wizard."
+msgstr ""
+
+#: includes/admin/class-admin-menu.php:119
+msgid ""
+"The setup interface files are missing. Please reinstall a complete plugin "
+"package."
+msgstr ""
+
+#: includes/api/class-client.php:46 includes/sync/class-cms-job.php:64
+msgid "Re-enter the Magento integration credentials in Account."
+msgstr ""
+
+#: includes/api/class-client.php:95
+msgid ""
+"Enter a public HTTPS Magento root URL, without /rest, credentials, query "
+"parameters or a custom port."
+msgstr ""
+
+#: includes/api/class-client.php:212
+#. translators: %d: HTTP status.
+msgid "Magento returned HTTP %d."
+msgstr ""
+
+#: includes/api/class-client.php:217
+msgid "The Magento hostname could not be resolved."
+msgstr ""
+
+#: includes/api/class-client.php:220
+msgid "The connection to Magento failed."
+msgstr ""
+
+#: includes/api/class-client.php:223
+msgid "The Magento API request timed out."
+msgstr ""
+
+#: includes/api/class-client.php:226
+msgid "The TLS handshake with Magento failed."
+msgstr ""
+
+#: includes/api/class-client.php:231
+msgid ""
+"Magento TLS certificate verification failed. Check the certificate chain "
+"and trusted certificates."
+msgstr ""
+
+#: includes/api/class-client.php:234
+msgid "Magento closed the connection without a response."
+msgstr ""
+
+#: includes/api/class-client.php:241
+msgid "The connection was interrupted while transferring data to or from Magento."
+msgstr ""
+
+#: includes/api/class-client.php:245
+msgid "WordPress could not initialize the Magento request."
+msgstr ""
+
+#: includes/api/class-client.php:246
+msgid "WordPress could not complete the Magento request."
+msgstr ""
+
+#: includes/api/class-client.php:253
+#. translators: %s: network phase.
+msgid "The timeout occurred during the %s phase."
+msgstr ""
+
+#: includes/api/class-client.php:260
+#. translators: 1: error description, 2: HTTP method, 3: API endpoint, 4:
+#. attempts, 5: elapsed seconds.
+msgid "%1$s %2$s %3$s failed on attempt %4$d after %5$s seconds."
+msgstr ""
+
+#: includes/api/class-client.php:276
+msgid ""
+"Connection tests require PHP cURL and a direct HTTPS connection without a "
+"configured WordPress HTTP proxy."
+msgstr ""
+
+#: includes/api/class-client.php:294
+msgid "This API operation is not supported."
+msgstr ""
+
+#: includes/api/class-client.php:298
+msgid "Invalid API query parameters."
+msgstr ""
+
+#: includes/api/class-client.php:308
+msgid "The Magento hostname could not be resolved to a public address."
+msgstr ""
+
+#: includes/api/class-client.php:313
+msgid "Private or reserved Magento addresses are not supported."
+msgstr ""
+
+#: includes/api/class-client.php:324
+msgid "WordPress rejected the Magento URL."
+msgstr ""
+
+#: includes/api/class-client.php:396
+msgid ""
+"Magento rejected the integration credentials. Check that the integration is "
+"active and all four values are correct."
+msgstr ""
+
+#: includes/api/class-client.php:397
+msgid "The requested Magento product or API endpoint was not found."
+msgstr ""
+
+#: includes/api/class-client.php:398
+msgid ""
+"The integration lacks permission for this store, catalog or product write "
+"operation."
+msgstr ""
+
+#: includes/api/class-client.php:399
+msgid "Magento is rate limiting requests. Wait before testing again."
+msgstr ""
+
+#: includes/api/class-client.php:401
+msgid ""
+"Magento returned an unexpected HTTP status. Check the root URL and API "
+"availability; redirects are not followed."
+msgstr ""
+
+#: includes/api/class-client.php:411
+msgid "Magento returned an invalid or oversized JSON response."
+msgstr ""
+
+#: includes/api/class-client.php:427
+msgid "Enter an exact SKU of up to 191 characters."
+msgstr ""
+
+#: includes/api/class-client.php:434
+msgid "Magento did not return the exact requested SKU."
+msgstr ""
+
+#: includes/api/class-client.php:452
+msgid "Cannot retrieve inventory without a valid product identity."
+msgstr ""
+
+#: includes/api/class-client.php:459
+msgid ""
+"Magento returned missing or mismatched inventory. Stock was not updated. "
+"Check inventory API access and retry."
+msgstr ""
+
+#: includes/api/class-client.php:527
+msgid ""
+"Magento configurable parent discovery is incomplete or invalid. Verify "
+"configurable link metadata and a catalogue of at most 1,000 configurable "
+"products before importing."
+msgstr ""
+
+#: includes/api/class-client.php:597
+msgid "No Magento product was found with this ID."
+msgstr ""
+
+#: includes/api/class-client.php:611
+msgid ""
+"Magento returned an invalid product list or identity. No products from this "
+"page were queued."
+msgstr ""
+
+#: includes/api/class-client.php:631
+msgid "Magento did not return configuration for this store view."
+msgstr ""
+
+#: includes/api/class-client.php:651
+msgid "The specified store-view code was not found or is inactive."
+msgstr ""
+
+#: includes/api/class-client.php:666
+msgid "Magento did not return the expected catalog response."
+msgstr ""
+
+#: includes/api/class-product-scopes.php:20
+msgid "Choose an active Magento store view or All Store Views in product mapping."
+msgstr ""
+
+#: includes/api/class-product-scopes.php:46
+msgid "Connect Magento in Account to load store views."
+msgstr ""
+
+#: includes/class-installer.php:21
+msgid ""
+"Activate Webkul Data Sync for Magento and WooCommerce separately for each "
+"site. Network activation is not supported yet."
+msgstr ""
+
+#: includes/class-requirements.php:23
+msgid "Webkul Data Sync for Magento and WooCommerce requires PHP 7.4 or later."
+msgstr ""
+
+#: includes/class-requirements.php:26
+msgid ""
+"Webkul Data Sync for Magento and WooCommerce requires WordPress 6.6 or "
+"later."
+msgstr ""
+
+#: includes/class-requirements.php:29
+msgid ""
+"Webkul Data Sync for Magento and WooCommerce requires WooCommerce 9.0 or "
+"later to be active."
+msgstr ""
+
+#: includes/core/class-connection-context.php:23
+msgid ""
+"This connection is unavailable. Restore its provider or reconnect the "
+"account before resuming work."
+msgstr ""
+
+#: includes/core/class-crypto.php:31
+msgid "Credential storage requires the PHP Sodium extension."
+msgstr ""
+
+#: includes/core/class-crypto.php:38
+msgid "Credentials could not be encrypted. Nothing was saved."
+msgstr ""
+
+#: includes/core/class-crypto.php:64
+msgid ""
+"Saved credentials cannot be read. Re-enter all four credentials and save "
+"again."
+msgstr ""
+
+#: includes/core/class-listing-cache.php:22
+msgid "Reload Performance and try again."
+msgstr ""
+
+#: includes/core/class-listing-cache.php:26
+msgid "Enter whole minutes from 0 to 1440."
+msgstr ""
+
+#: includes/core/class-listing-cache.php:32
+msgid "Could not save cache durations."
+msgstr ""
+
+#: includes/core/class-listing-cache.php:109
+msgid "The connection changed. Reload this screen."
+msgstr ""
+
+#: includes/core/class-settings.php:202
+msgid ""
+"Use unique positive Magento category IDs and existing WooCommerce "
+"categories. Each category can appear only once; up to 100 pairs are "
+"supported."
+msgstr ""
+
+#: includes/core/class-settings.php:216
+msgid "Use supported mapping settings and allow creation, updates, or both."
+msgstr ""
+
+#: includes/core/class-settings.php:233
+msgid "Another connection or mapping operation is running. Please retry."
+msgstr ""
+
+#: includes/core/class-settings.php:240
+msgid "The connection or mapping changed. Reload mappings before saving again."
+msgstr ""
+
+#: includes/core/class-settings.php:261
+msgid "Mappings could not be saved. Reload and retry."
+msgstr ""
+
+#: includes/deletion/class-controller.php:25
+msgid "Invalid or expired deletion request. Refresh and review the selection again."
+msgstr ""
+
+#: includes/deletion/class-controller.php:32
+msgid "A connector operation is running. Try again shortly."
+msgstr ""
+
+#: includes/deletion/class-controller.php:44
+msgid ""
+"Could not save or load the deletion job. Check the background deletion "
+"queue before retrying."
+msgstr ""
+
+#: includes/deletion/class-controller.php:84
+msgid "You cannot delete these records."
+msgstr ""
+
+#: includes/deletion/class-controller.php:161
+msgid ""
+"One of these records is already in a deletion job. Review the selection "
+"again."
+msgstr ""
+
+#: includes/deletion/class-controller.php:220
+msgid "Some links changed or are unavailable. Reload the records and select again."
+msgstr ""
+
+#: includes/deletion/class-links.php:162
+msgid "The record, permissions or ownership changed. Review its link."
+msgstr ""
+
+#: includes/deletion/class-links.php:165
+msgid "Trash is disabled. Permanent deletion requires separate confirmation."
+msgstr ""
+
+#: includes/deletion/class-links.php:185
+msgid "Missing or ambiguous link, or an unlinked variation."
+msgstr ""
+
+#: includes/deletion/class-links.php:193
+msgid "Already queued or blocked from syncing. Check Manage sync blocks under Logs."
+msgstr ""
+
+#: includes/deletion/class-links.php:198
+msgid "Only ordinary single-site customer accounts are eligible."
+msgstr ""
+
+#: includes/deletion/class-links.php:202
+msgid "This customer has order history or authored content. Use unlink only."
+msgstr ""
+
+#: includes/deletion/class-links.php:210
+msgid "Orders with refunds must be reviewed separately."
+msgstr ""
+
+#: includes/deletion/class-worker.php:69
+msgid "Operation interrupted. Check both stores before retrying."
+msgstr ""
+
+#: includes/deletion/class-worker.php:71
+msgid "Magento deletion succeeded. Review the local step."
+msgstr ""
+
+#: includes/deletion/class-worker.php:99
+msgid ""
+"An earlier write is unconfirmed. Inspect both stores before explicitly "
+"retrying."
+msgstr ""
+
+#: includes/deletion/class-worker.php:133
+msgid "Local deletion was not confirmed. Inspect the record before retrying."
+msgstr ""
+
+#: includes/deletion/class-worker.php:152
+msgid "This SKU cannot be safely addressed for deletion."
+msgstr ""
+
+#: includes/deletion/class-worker.php:162
+msgid "Cannot verify the Magento store view."
+msgstr ""
+
+#: includes/deletion/class-worker.php:177
+msgid ""
+"Magento identity, store, order history or cancellation eligibility could "
+"not be verified."
+msgstr ""
+
+#: includes/deletion/class-worker.php:182
+msgid ""
+"Magento did not confirm the operation. Verify its current state before "
+"retrying."
+msgstr ""
+
+#: includes/feeds/class-field-sources.php:22
+#: src/admin/tabs/logs.js:159
+#: src/components/import-job-progress.js:83
+#: src/components/imported-products.js:230
+#: src/components/recent-activity.js:35
+msgid "SKU"
+msgstr ""
+
+#: includes/feeds/class-field-sources.php:27
+msgid "Product name"
+msgstr ""
+
+#: includes/feeds/class-field-sources.php:32
+msgid "Description"
+msgstr ""
+
+#: includes/feeds/class-field-sources.php:37
+msgid "Short description"
+msgstr ""
+
+#: includes/feeds/class-field-sources.php:42
+msgid "Regular price"
+msgstr ""
+
+#: includes/feeds/class-field-sources.php:47
+msgid "Sale price"
+msgstr ""
+
+#: includes/feeds/class-field-sources.php:52
+msgid "Stock quantity and status"
+msgstr ""
+
+#: includes/feeds/class-mapper.php:51
+msgid ""
+"Use supported, compatible fields and keep SKU selected as the product "
+"identifier."
+msgstr ""
+
+#: includes/feeds/class-mapper.php:92
+#. translators: %s: product field label.
+msgid ""
+"Enter a valid value for %s. Numbers must be non-negative with up to four "
+"decimal places."
+msgstr ""
+
+#: includes/feeds/class-mapper.php:97
+msgid ""
+"SKU is required. New products also require a selected, present name and "
+"regular price."
+msgstr ""
+
+#: includes/logs/class-log-repository.php:39
+#: includes/logs/class-log-repository.php:173
+msgid "Product sync failed."
+msgstr ""
+
+#: includes/logs/class-log-repository.php:40
+#: includes/logs/class-log-repository.php:173
+msgid "Product sync completed."
+msgstr ""
+
+#: includes/logs/class-log-repository.php:198
+msgid "Logs could not be loaded or changed. Please retry."
+msgstr ""
+
+#: includes/logs/class-log-repository.php:236
+msgid "Activity could not be loaded. Please retry."
+msgstr ""
+
+#: includes/logs/class-log-settings.php:40
+msgid "Settings are being saved. Please retry."
+msgstr ""
+
+#: includes/logs/class-log-settings.php:45
+msgid "Settings changed. Reload before saving."
+msgstr ""
+
+#: includes/logs/class-log-settings.php:49
+msgid "Logging settings could not be saved."
+msgstr ""
+
+#: includes/migration/class-schema-upgrader.php:153
+msgid "Connector storage is being prepared. Please try again shortly."
+msgstr ""
+
+#: includes/migration/class-schema-upgrader.php:206
+msgid ""
+"Connector storage could not be prepared. Check the database permissions and "
+"try again."
+msgstr ""
+
+#: includes/rest/class-accounts-controller.php:92
+msgid ""
+"You are not authorized to manage this connection. Reload the page and try "
+"again."
+msgstr ""
+
+#: includes/rest/class-category-images-controller.php:86
+msgid "You do not have permission to manage product category images."
+msgstr ""
+
+#: includes/rest/class-cms-controller.php:137
+msgid "You do not have permission to import WordPress pages."
+msgstr ""
+
+#: includes/rest/class-export-products-controller.php:105
+msgid "You do not have permission to view products."
+msgstr ""
+
+#: includes/rest/class-export-products-controller.php:133
+msgid "Another product operation is running. Retry shortly."
+msgstr ""
+
+#: includes/rest/class-export-products-controller.php:138
+msgid "Reload the product listing for the current store before saving."
+msgstr ""
+
+#: includes/rest/class-export-products-controller.php:142
+msgid "Export mappings changed. Reload the product listing before saving."
+msgstr ""
+
+#: includes/rest/class-export-products-controller.php:146
+msgid "You cannot edit this product listing."
+msgstr ""
+
+#: includes/rest/class-export-products-controller.php:149
+msgid "This product is imported or its original direction is unknown."
+msgstr ""
+
+#: includes/rest/class-export-products-controller.php:168
+msgid "Listing could not be saved. Reload and retry."
+msgstr ""
+
+#: includes/rest/class-imported-products-controller.php:65
+msgid "You do not have permission to view imported products."
+msgstr ""
+
+#: includes/rest/class-logs-controller.php:168
+msgid "From date must be on or before To date."
+msgstr ""
+
+#: includes/rest/class-logs-controller.php:194
+msgid "Use narrower filters to export at most 10,000 logs."
+msgstr ""
+
+#: includes/rest/class-logs-controller.php:225
+msgid "Another store operation is running. Retry shortly."
+msgstr ""
+
+#: includes/rest/class-logs-controller.php:230
+msgid "Reload logs and confirm clearing the current store."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:172
+msgid "Connect and test your Magento account to load attributes."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:179
+#: includes/rest/class-settings-controller.php:206
+#: includes/rest/class-settings-controller.php:233
+msgid "Re-enter the integration credentials in Account."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:186
+msgid "The account changed. Reload mapping before choosing attributes."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:199
+msgid "Connect and test your Magento account to load category paths."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:213
+msgid "The account changed. Reload mapping before choosing categories."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:226
+msgid ""
+"Connect and test your Magento account to load tax classes and attribute "
+"sets."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:240
+msgid "The account changed. Reload mapping before choosing export defaults."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:254
+msgid "Taxable — Standard"
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:267
+msgid "Shipping only"
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:272
+msgid "Not taxable"
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:291
+msgid "Choose whether to remove connector data."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:294
+msgid "Could not save the uninstall preference."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:372
+msgid "This product operation is disabled in your settings."
+msgstr ""
+
+#: includes/rest/class-settings-controller.php:376
+msgid "Provide a sample containing only the supported product fields."
+msgstr ""
+
+#: includes/rest/class-sync-controller.php:156
+msgid "You do not have permission to import products."
+msgstr ""
+
+#: includes/sync/class-attribute-auto.php:14
+#. translators: %s: WooCommerce attribute name or Magento attribute set label.
+msgid ""
+"Attribute \"%s\" has no unique automatic match. Create matching attributes "
+"in both stores or save an explicit Attribute Mapping."
+msgstr ""
+
+#: includes/sync/class-attribute-auto.php:38
+#: src/components/export-row-action.js:18
+msgid "Magento attribute set"
+msgstr ""
+
+#: includes/sync/class-attribute-auto.php:90
+#. translators: %s: Name of the product-specific WooCommerce attribute.
+msgid ""
+"Attribute \"%s\" is product-specific. Use an existing WooCommerce global "
+"attribute for ordinary attribute synchronization."
+msgstr ""
+
+#: includes/sync/class-attribute-catalog.php:17
+msgid "The WooCommerce attribute no longer exists."
+msgstr ""
+
+#: includes/sync/class-attribute-catalog.php:28
+#: includes/sync/class-attribute-catalog.php:49
+#: includes/sync/class-attribute-mapping.php:75
+msgid "This attribute exceeds the supported 1,000-option limit."
+msgstr ""
+
+#: includes/sync/class-attribute-catalog.php:40
+msgid "Choose a supported dropdown or multiselect Magento attribute."
+msgstr ""
+
+#: includes/sync/class-attribute-catalog.php:73
+msgid ""
+"Magento returned an incomplete attribute catalog or more than 1,000 "
+"attributes."
+msgstr ""
+
+#: includes/sync/class-attribute-catalog.php:90
+msgid "Magento returned an incomplete attribute catalog. Reload and try again."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:23
+msgid "Use up to 100 attribute mapping pairs."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:27
+msgid ""
+"Map each existing WooCommerce attribute and supported Magento attribute "
+"only once."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:33
+msgid "Map each existing attribute option only once on each side."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:52
+#. translators: %s: Magento attribute code.
+msgid "Attribute \"%s\" is missing or has an incompatible type or scope."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:58
+#. translators: %s: Magento attribute code.
+msgid ""
+"Options for \"%s\" changed. Reload Attribute Mapping and save valid option "
+"pairs."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:85
+#. translators: %s: Magento attribute option label.
+msgid ""
+"Option label \"%s\" is ambiguous in Magento. Add explicit option pairs in "
+"Attribute Mapping."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:97
+#. translators: %s: WooCommerce attribute term name.
+msgid ""
+"Option label \"%s\" is ambiguous in WooCommerce. Add explicit option pairs "
+"in Attribute Mapping."
+msgstr ""
+
+#: includes/sync/class-attribute-mapping.php:106
+#. translators: 1: Source option label or ID, 2: Magento attribute code.
+msgid ""
+"Option \"%1$s\" for attribute \"%2$s\" has no unique available label match. "
+"Add an option pair in Attribute Mapping before synchronizing."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:10
+msgid "Attribute values must contain option IDs."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:13
+msgid "An attribute contains an invalid option ID."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:48
+msgid "A dropdown attribute cannot contain multiple options."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:73
+#. translators: %d: number of additional skipped attributes.
+msgid "and %d more"
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:76
+#. translators: %s: Magento attribute codes.
+msgid ""
+"Skipped %s because the attribute or its options had no unique match. Review "
+"Attribute Mapping."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:109
+msgid "Attribute import ownership was lost. Retry the import."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:114
+msgid "Attribute recovery could not be saved. No product write was started."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:125
+msgid ""
+"The product was saved but attribute ownership is pending. Retry the import "
+"to recover it."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:129
+msgid "Attribute recovery cleanup is pending. Retry the import."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:145
+msgid "Magento returned an invalid attribute set."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:162
+#. translators: %s: Mapped Magento attribute code.
+msgid "Mapped attribute \"%s\" is not in the Magento product attribute set."
+msgstr ""
+
+#: includes/sync/class-attribute-sync.php:179
+#. translators: %s: Magento attribute code.
+msgid ""
+"Attribute \"%s\" cannot be cleared or replaced without conflicting with its "
+"required setting or manual destination value."
+msgstr ""
+
+#: includes/sync/class-category-catalog.php:23
+msgid ""
+"The category catalog is incomplete, invalid, or exceeds 1,000 categories. "
+"Narrow the connected store catalog before loading mappings."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:61
+msgid "The initiating user no longer has permission to synchronize category images."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:64
+#: includes/sync/class-category-image-sync.php:9
+msgid "Only Magento to WooCommerce category image import is supported."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:69
+msgid "Verify an explicit Magento store view before synchronizing category images."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:72
+msgid ""
+"The connection or category mapping changed. Start a new job with the saved "
+"settings."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:76
+msgid "Save valid category pairs before synchronizing images."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:81
+msgid "Each saved category must occur once and use a valid category ID."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:85
+msgid ""
+"A mapped product category is missing or cannot be edited by the initiating "
+"user."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:93
+#: includes/sync/class-export-queue.php:46 includes/sync/class-queue.php:152
+msgid "WooCommerce background scheduling is not available."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:98
+msgid "A category image job is already queued or running."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:107
+msgid "The job was saved but could not be scheduled. Resume to try again."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:110
+msgid ""
+"The category image job could not be saved. Refresh progress before trying "
+"again."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:115
+msgid "You cannot manage category image jobs."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:122
+msgid "This category image job is unavailable for the current store."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:134
+msgid "Unknown category image job action."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:148
+#: includes/sync/class-export-queue.php:115 includes/sync/class-queue.php:249
+msgid "The stop request could not be saved. Try again shortly."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:155
+msgid "Only a completed or stopped job can be cleared."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:159
+msgid "Stop the active category image job before resuming or retrying."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:167
+msgid "This action is unavailable for the current job."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:171
+msgid "The job could not be scheduled. Resume to try again."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:173
+msgid "The job could not be changed. Reload progress and try again."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:189
+msgid "Category image export is no longer supported."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:206
+msgid ""
+"Category image processing was interrupted. Resume to verify its saved "
+"recovery state."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:239
+#: includes/sync/class-category-image-queue.php:241
+msgid "Re-enter the Magento integration credentials."
+msgstr ""
+
+#: includes/sync/class-category-image-queue.php:267
+#: includes/sync/class-export-queue.php:255
+msgid "Another connector operation is running. Try again shortly."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:13
+msgid "The mapped product category is missing or cannot be edited."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:14
+msgid "Category image operation ownership was lost."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:16
+msgid "The saved category image operation belongs to a different mapping."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:23
+msgid "No source category image; the destination was preserved."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:24
+msgid "The destination category already has an image; replacement was not enabled."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:39
+msgid "The configured Magento store view is missing or inactive."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:49
+msgid ""
+"The Magento category is outside this store root or its identity could not "
+"be verified."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:60
+msgid "Magento returned an invalid category image."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:68
+#: includes/sync/class-category-image-sync.php:71
+msgid "The category image path is unsafe."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:89
+msgid "The category thumbnail is not an image attachment."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:94
+msgid "The Magento category image changed. Start a new operation."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:98
+msgid "The Magento category image bytes changed. Start a new operation."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:104
+msgid "The staged category image could not be checked. No attachment was created."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:105
+msgid "More than one staged category image was found. Review the media library."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:108
+msgid "The category thumbnail changed. Manual edits were preserved."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:111
+msgid "Category image upload permission or operation ownership was lost."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:119
+msgid ""
+"The staged category image was edited or removed. Manual edits were "
+"preserved."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:122
+msgid "The Magento category image changed before assignment."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:125
+msgid "The Magento category image bytes changed before assignment."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:130
+msgid "Category image operation ownership or edit permission was lost."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:133
+msgid ""
+"The staged category image changed before assignment. Manual edits were "
+"preserved."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:136
+msgid ""
+"The category thumbnail changed before assignment. Manual edits were "
+"preserved."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:140
+msgid "The category thumbnail changed before assignment."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:151
+msgid "The category thumbnail could not be assigned safely."
+msgstr ""
+
+#: includes/sync/class-category-image-sync.php:153
+msgid "Category image imported."
+msgstr ""
+
+#: includes/sync/class-category-mapping.php:13
+msgid "Use separate import and export category mappings."
+msgstr ""
+
+#: includes/sync/class-category-mapping.php:15
+msgid "Use at most 100 category mappings per direction."
+msgstr ""
+
+#: includes/sync/class-category-mapping.php:19
+msgid ""
+"Use unique category IDs, a destination name when creating, and a valid "
+"mapped parent."
+msgstr ""
+
+#: includes/sync/class-category-mapping.php:22
+msgid "Two source categories cannot create the same destination path."
+msgstr ""
+
+#: includes/sync/class-category-mapping.php:30
+msgid "Every parent must be mapped, and category mappings must not contain cycles."
+msgstr ""
+
+#: includes/sync/class-category-pairs.php:58
+msgid ""
+"Map matching hierarchy levels on both sides. Use each category with only "
+"one counterpart, and choose an existing category on at least one side of "
+"each level."
+msgstr ""
+
+#: includes/sync/class-category-registry.php:10
+msgid "Category operation ownership was lost. Retry the product sync."
+msgstr ""
+
+#: includes/sync/class-category-registry.php:14
+msgid "The category identity could not be saved. Retry to reconcile it."
+msgstr ""
+
+#: includes/sync/class-category-registry.php:17
+#: includes/sync/class-category-sync.php:159
+#: includes/sync/class-category-sync.php:175
+msgid "Category operation ownership was lost."
+msgstr ""
+
+#: includes/sync/class-category-registry.php:21
+msgid "Category recovery is pending. Retry the product import."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:33
+msgid "The configured Magento store must have one active category root."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:40
+msgid "Magento returned invalid category metadata."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:53
+msgid ""
+"Magento did not return valid product category assignments. No assignments "
+"were changed."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:56
+msgid "Magento returned an invalid product category ID."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:66
+msgid "Invalid category direction."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:69
+#: includes/sync/class-category-sync.php:207
+msgid "Category assignment permission or operation ownership was lost."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:72
+msgid "Invalid source category ID."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:85
+msgid ""
+"The source hierarchy changed or a parent is unmapped. Map every ancestor "
+"below the store root before syncing this product."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:93
+#: includes/sync/class-category-sync.php:102
+msgid "Multiple category mappings resolve to the same destination."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:117
+msgid ""
+"A destination category is missing, renamed, or has a different parent. "
+"Review the category mapping."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:124
+#: includes/sync/class-category-sync.php:145
+msgid ""
+"The destination category path is ambiguous. Select an existing category "
+"explicitly."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:148
+msgid ""
+"Magento returned a conflicting destination category. Select it explicitly "
+"by ID."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:157
+msgid "You do not have permission to create product categories."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:169
+msgid "Magento returned ambiguous category recovery results."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:172
+msgid ""
+"A previous Magento category creation is unconfirmed. Review Magento before "
+"retrying; no duplicate creation was attempted."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:186
+msgid ""
+"Magento category creation returned an unexpected identity. Retry to "
+"reconcile the saved intent."
+msgstr ""
+
+#: includes/sync/class-category-sync.php:227
+msgid ""
+"The product was saved but category ownership is pending. Retry this import "
+"to recover it."
+msgstr ""
+
+#: includes/sync/class-cms-catalog.php:119
+msgid ""
+"This CMS page is missing or is not assigned to the connected Magento store "
+"view."
+msgstr ""
+
+#: includes/sync/class-cms-catalog.php:156
+msgid ""
+"The connected Magento store view is missing or inactive. Verify the "
+"connection before importing CMS pages."
+msgstr ""
+
+#: includes/sync/class-cms-catalog.php:169
+msgid ""
+"Magento denied CMS access. Enable Content > Pages and store-view read "
+"permissions for the integration, reactivate it if necessary, and verify the "
+"connection."
+msgstr ""
+
+#: includes/sync/class-cms-catalog.php:175
+msgid ""
+"Magento returned an invalid CMS page list or identity. No pages were "
+"imported."
+msgstr ""
+
+#: includes/sync/class-cms-content.php:12
+msgid "Executable scripts or PHP were removed."
+msgstr ""
+
+#: includes/sync/class-cms-content.php:15
+msgid ""
+"Source styles were removed; review the page appearance in your WordPress "
+"theme."
+msgstr ""
+
+#: includes/sync/class-cms-content.php:20
+msgid ""
+"Magento widgets, directives, Page Builder and layout features require "
+"manual review; they were not converted."
+msgstr ""
+
+#: includes/sync/class-cms-content.php:24
+msgid "WordPress shortcodes and block instructions were made inert."
+msgstr ""
+
+#: includes/sync/class-cms-content.php:29
+msgid ""
+"Images and media were not downloaded. Review media and relative links "
+"manually."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:23
+msgid "Choose Import All or select CMS pages to import."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:28
+msgid "Select between 1 and 100 distinct Magento CMS pages."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:32
+msgid "CMS page IDs must be positive integers."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:36
+msgid "Choose one linked WordPress page to update."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:44
+msgid "The initiating user no longer has permission to import WordPress pages."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:48
+msgid "Verify the Magento connection before importing CMS pages."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:51
+msgid "The Magento connection changed. Reload CMS pages and start a new import."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:78
+#. translators: %d: Magento CMS page ID.
+msgid "CMS page #%d"
+msgstr ""
+
+#: includes/sync/class-cms-job.php:112
+msgid ""
+"The previous worker stopped before confirming this page. Review it and use "
+"Retry failed; saved ownership prevents duplicate pages."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:117 includes/sync/class-cms-sync.php:11
+msgid "Sync blocked by a deletion job. Check Manage sync blocks under Logs."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:135
+msgid "Created a WordPress draft."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:136
+msgid "Updated the linked WordPress page; its publication status was preserved."
+msgstr ""
+
+#: includes/sync/class-cms-job.php:138
+msgid "Review required:"
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:14
+msgid "Magento returned an invalid CMS page."
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:17
+msgid "You do not have permission to edit pages."
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:25
+msgid "The imported page link changed. Reload the list before updating."
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:29
+msgid ""
+"You do not have permission to update this page in its current publication "
+"status."
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:53 includes/sync/class-product-sync.php:245
+#: includes/sync/class-product-sync.php:417
+msgid "Import ownership was lost. Reload and retry."
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:59
+msgid "WordPress could not save this page. Retry to recover any interrupted import."
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:62
+msgid "Import ownership was lost after saving. Retry to recover the page link."
+msgstr ""
+
+#: includes/sync/class-cms-sync.php:135
+msgid ""
+"The page link is missing, conflicting, trashed or no longer owned by this "
+"connector. Resolve its ownership before importing; no unrelated page will "
+"be adopted."
+msgstr ""
+
+#: includes/sync/class-export-creation.php:37
+msgid ""
+"Enter a default weight from 0 to 99999999.9999 with up to four decimal "
+"places, or leave it blank."
+msgstr ""
+
+#: includes/sync/class-export-creation.php:86
+msgid "Choose a default Magento attribute set or enter a listing override."
+msgstr ""
+
+#: includes/sync/class-export-creation.php:100
+msgid ""
+"Map this product’s WooCommerce tax status/class or enter a tax-class "
+"override."
+msgstr ""
+
+#: includes/sync/class-export-creation.php:127
+msgid "Set a default weight in Export Mapping or enter a weight in Edit listing."
+msgstr ""
+
+#: includes/sync/class-export-creation.php:128
+msgid ""
+"Check the product weight and Magento weight unit, or enter a weight in Edit "
+"listing."
+msgstr ""
+
+#: includes/sync/class-export-creation.php:152
+msgid ""
+"Use valid export defaults, supported weight units and one mapping per "
+"WooCommerce tax status/class."
+msgstr ""
+
+#: includes/sync/class-export-list.php:122
+msgid "Could not load products. Please retry."
+msgstr ""
+
+#: includes/sync/class-export-options.php:41
+msgid "None"
+msgstr ""
+
+#: includes/sync/class-export-options.php:104
+msgid ""
+"Magento denied access to product tax classes. A successful account "
+"connection does not verify this permission. Check the integration API "
+"permission Magento_Tax::manage_tax. If access is already allowed, test the "
+"connection again in Account."
+msgstr ""
+
+#: includes/sync/class-export-options.php:105
+msgid ""
+"Magento denied access to product attribute sets. A successful account "
+"connection does not verify this permission. Check the integration API "
+"permission Magento_Catalog::sets. If access is already allowed, test the "
+"connection again in Account."
+msgstr ""
+
+#: includes/sync/class-export-options.php:126
+msgid ""
+"Magento returned incomplete or too many export choices. Check the "
+"integration permissions and retry."
+msgstr ""
+
+#: includes/sync/class-export-product.php:51
+msgid "Magento export requires an exact SKU of at most 64 bytes."
+msgstr ""
+
+#: includes/sync/class-export-product.php:75
+msgid "Magento returned ambiguous product attributes."
+msgstr ""
+
+#: includes/sync/class-export-product.php:83
+msgid ""
+"The resulting Magento sale price must be below the regular price. Review "
+"mappings and prices."
+msgstr ""
+
+#: includes/sync/class-export-product.php:94
+msgid "Magento must provide a valid timezone for sale prices."
+msgstr ""
+
+#: includes/sync/class-export-product.php:103
+msgid ""
+"Sale dates must align with Magento calendar-day boundaries. Exclude sale "
+"price or adjust the schedule before exporting."
+msgstr ""
+
+#: includes/sync/class-export-product.php:110
+msgid "The sale end must follow its start."
+msgstr ""
+
+#: includes/sync/class-export-product.php:121
+msgid ""
+"Export supports whole managed quantities without backorders. Enter a "
+"quantity or exclude inventory."
+msgstr ""
+
+#: includes/sync/class-export-product.php:135
+msgid ""
+"New products require a Magento attribute-set ID, tax-class ID and "
+"non-negative weight in Magento units."
+msgstr ""
+
+#: includes/sync/class-export-product.php:191
+msgid "Magento did not return a valid attribute set."
+msgstr ""
+
+#: includes/sync/class-export-product.php:199
+#: includes/sync/class-export-product.php:222
+#: includes/sync/class-product-export.php:375
+msgid "Magento returned incomplete attribute metadata."
+msgstr ""
+
+#: includes/sync/class-export-product.php:230
+#. translators: %s: required Magento attribute code.
+msgid ""
+"The chosen Magento attribute set requires \"%s\", which this export cannot "
+"supply. Choose a compatible set."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:35
+msgid "The initiating user no longer has permission to export products."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:37
+#: includes/sync/class-product-export.php:57
+msgid "Verify the Magento connection before exporting."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:38
+msgid ""
+"The connection or export mapping changed. Stop this queue and start a new "
+"export with the current settings."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:41
+msgid "Confirm matching currency and price conventions before exporting."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:52
+msgid "An export is already queued or running."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:55
+msgid "Choose a single product or the entire catalogue explicitly."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:62
+msgid "Choose a product with an exact SKU."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:65
+msgid ""
+"This product is unavailable, unsupported, or its SKU changed. Reload the "
+"product list."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:68
+msgid "Use valid export listing values."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:84
+msgid "Export saved but could not be scheduled. Resume to try again."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:86
+msgid "The export queue could not be saved. Refresh progress before trying again."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:98
+msgid "This export job is not available for the current Magento store."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:131
+msgid "Only a finished or stopped export can be cleared."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:139
+msgid "Stop the active export before resuming or retrying another job."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:155
+msgid "This action is not available for the current export job."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:163
+msgid "The export could not be scheduled. Resume it to try again."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:167 includes/sync/class-queue.php:301
+msgid "The job could not be changed. Reload its status and try again."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:194
+msgid "Export processing was interrupted. Review the details and resume the queue."
+msgstr ""
+
+#: includes/sync/class-export-queue.php:235
+msgid ""
+"The worker was interrupted after claiming this product. Check its Magento "
+"state before a new export; this queue will not repeat the write."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:20
+#. translators: %d: previously linked Magento product ID.
+msgid ""
+"Linked Magento product #%d is missing. To create a replacement, enable "
+"Allow new products in Export Mapping and use Export."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:26
+#. translators: %d: previously linked Magento product ID.
+msgid ""
+"Magento returned HTTP 404 while checking product #%d. The connector could "
+"not verify that the product is missing. The original link was kept."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:33
+msgid ""
+"The linked Magento product has a different SKU or product type. Review the "
+"link before exporting."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:60
+#. translators: %s: requested WooCommerce SKU.
+msgid ""
+"Magento could not confirm that SKU \"%s\" is available. Check for another "
+"product with this SKU."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:112
+msgid ""
+"Magento could not verify that this SKU is missing. The pending export was "
+"kept. Check the store view and retry."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:121
+msgid ""
+"Magento has this SKU, but the original creation could not be verified. "
+"Review the product in Magento. No link or product was changed."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:135
+msgid "Review the pending image operation before retrying this product."
+msgstr ""
+
+#: includes/sync/class-export-recovery.php:137
+msgid ""
+"The previous product operation was reconciled. A new export will prepare "
+"its images."
+msgstr ""
+
+#: includes/sync/class-magento-product.php:22
+msgid "Only valid Magento simple products can be imported."
+msgstr ""
+
+#: includes/sync/class-magento-product.php:25
+msgid "Magento returned malformed product attributes."
+msgstr ""
+
+#: includes/sync/class-magento-product.php:39
+msgid "Magento returned malformed or duplicate product attributes."
+msgstr ""
+
+#: includes/sync/class-magento-product.php:93
+msgid ""
+"The Magento sale dates or store timezone could not be interpreted safely. "
+"Correct them or exclude sale price from import."
+msgstr ""
+
+#: includes/sync/class-media-export.php:29
+msgid "The superseded Magento image was edited; it was retained without changes."
+msgstr ""
+
+#: includes/sync/class-media-export.php:33
+msgid "The superseded Magento image bytes changed; it was preserved."
+msgstr ""
+
+#: includes/sync/class-media-export.php:37
+#: includes/sync/class-media-export.php:86
+#: includes/sync/class-media-import.php:36
+#: includes/sync/class-media-import.php:88
+msgid "Image operation ownership was lost."
+msgstr ""
+
+#: includes/sync/class-media-export.php:52
+msgid ""
+"A previously exported image was edited or removed in Magento. Its "
+"destination edits were preserved."
+msgstr ""
+
+#: includes/sync/class-media-export.php:56
+msgid "The destination image file changed. Its edits were preserved."
+msgstr ""
+
+#: includes/sync/class-media-export.php:97
+msgid "Checking the Magento image write before continuing."
+msgstr ""
+
+#: includes/sync/class-media-export.php:109
+msgid ""
+"Images transferred; existing Magento image roles were preserved. Review "
+"conflicts before restarting images."
+msgstr ""
+
+#: includes/sync/class-media-export.php:110
+#: includes/sync/class-media-import.php:101
+msgid ""
+"Images complete. Images removed from the source are retained at the "
+"destination."
+msgstr ""
+
+#: includes/sync/class-media-export.php:150
+msgid ""
+"Magento image write is unconfirmed. Retry images performs read-only "
+"reconciliation; no upload will be repeated."
+msgstr ""
+
+#: includes/sync/class-media-file.php:20
+msgid "The store image URL or file path is not supported."
+msgstr ""
+
+#: includes/sync/class-media-file.php:23
+msgid "The store image path is unsafe."
+msgstr ""
+
+#: includes/sync/class-media-file.php:28
+msgid "The image must be available as a readable local file."
+msgstr ""
+
+#: includes/sync/class-media-file.php:32
+msgid "The image exceeds the upload limit (at most 10 MiB)."
+msgstr ""
+
+#: includes/sync/class-media-file.php:35
+msgid "Use a valid JPEG, PNG or GIF image of at most 40 megapixels."
+msgstr ""
+
+#: includes/sync/class-media-file.php:37
+msgid "The image could not be read."
+msgstr ""
+
+#: includes/sync/class-media-file.php:44
+msgid "Image downloads require a direct public HTTPS connection with PHP cURL."
+msgstr ""
+
+#: includes/sync/class-media-file.php:47
+msgid "The image hostname could not be resolved."
+msgstr ""
+
+#: includes/sync/class-media-file.php:48
+msgid "Private or reserved image addresses are not supported."
+msgstr ""
+
+#: includes/sync/class-media-file.php:49
+msgid "WordPress rejected the image URL."
+msgstr ""
+
+#: includes/sync/class-media-file.php:53
+msgid "An image temporary file could not be created."
+msgstr ""
+
+#: includes/sync/class-media-file.php:64
+msgid ""
+"The image download failed. Check that the store media file is publicly "
+"accessible."
+msgstr ""
+
+#: includes/sync/class-media-file.php:70
+msgid "The image download was interrupted."
+msgstr ""
+
+#: includes/sync/class-media-import.php:21
+msgid ""
+"A previously imported image was edited or removed. Its destination edits "
+"were preserved."
+msgstr ""
+
+#: includes/sync/class-media-import.php:29
+msgid "Image recovery found more than one matching attachment."
+msgstr ""
+
+#: includes/sync/class-media-import.php:33
+msgid "The staged attachment changed before it could be recovered."
+msgstr ""
+
+#: includes/sync/class-media-import.php:42
+msgid "WordPress could not save the downloaded image."
+msgstr ""
+
+#: includes/sync/class-media-import.php:63
+msgid "A staged image was edited. Destination edits were preserved."
+msgstr ""
+
+#: includes/sync/class-media-import.php:100
+msgid ""
+"Product saved; manual image assignments were preserved. Review conflicts "
+"before restarting images."
+msgstr ""
+
+#: includes/sync/class-media-import.php:114
+msgid ""
+"Image assignments changed during recovery. Manual edits were preserved; "
+"resolve the assignments before cancelling or restarting."
+msgstr ""
+
+#: includes/sync/class-media-manifest.php:17
+msgid ""
+"This product contains unsupported media. Only JPEG, PNG and GIF images can "
+"be transferred."
+msgstr ""
+
+#: includes/sync/class-media-manifest.php:36
+#: includes/sync/class-media-manifest.php:48
+msgid "Image transfer supports up to 50 images per product."
+msgstr ""
+
+#: includes/sync/class-media-manifest.php:82
+msgid "Magento returned ambiguous or invalid image metadata."
+msgstr ""
+
+#: includes/sync/class-media-repository.php:47
+#: includes/sync/class-media-sync.php:22
+msgid ""
+"Resolve, retry or cancel the existing image operation before starting "
+"another product operation."
+msgstr ""
+
+#: includes/sync/class-media-repository.php:73
+msgid ""
+"An image write has an uncertain outcome. Reconcile it before cancelling or "
+"restarting."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:25
+msgid "Image imports require permission to upload files."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:49
+msgid "Product saved; image confirmation is pending recovery."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:75
+msgid ""
+"The source images or product identity changed. Restart images under the "
+"current source and saved mapping."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:86
+#: src/components/queue-results.js:32
+msgid "Images complete."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:86
+msgid "Product saved; images pending."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:91
+msgid "The initiating user no longer has permission to transfer these images."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:126
+msgid ""
+"Product completion is unconfirmed. Recover the product operation before "
+"retrying images."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:136
+msgid "Image processing was interrupted. Retry images to reconcile saved work."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:142
+msgid "Another connector operation is running. Retry shortly."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:152
+msgid "Image work cancelled. Confirmed images were retained."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:156
+msgid "Resolve or cancel active image work before restarting."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:160
+msgid "Enable images in the saved mapping before restarting."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:161
+msgid "Replaced by an explicit image restart."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:166
+msgid "This image action is not available."
+msgstr ""
+
+#: includes/sync/class-media-sync.php:167
+msgid "Review the source or manual image conflicts, then restart images."
+msgstr ""
+
+#: includes/sync/class-object-map.php:265
+msgid "Could not load imported products. Please retry."
+msgstr ""
+
+#: includes/sync/class-object-map.php:274
+msgid ""
+"The product identity could not be recorded. If a product was saved, "
+"retrying the same SKU will recover it without taking over another product."
+msgstr ""
+
+#: includes/sync/class-product-export.php:28
+msgid "Another product or connection operation is running. Retry shortly."
+msgstr ""
+
+#: includes/sync/class-product-export.php:33
+msgid ""
+"Export could not finish. Review the Magento product before retrying. Any "
+"uncertain write remains blocked to prevent accidental repetition."
+msgstr ""
+
+#: includes/sync/class-product-export.php:42
+msgid "Export queue ownership was lost."
+msgstr ""
+
+#: includes/sync/class-product-export.php:60
+msgid "Save mappings for this store and reload export settings before continuing."
+msgstr ""
+
+#: includes/sync/class-product-export.php:71
+msgid "Confirm matching price conventions."
+msgstr ""
+
+#: includes/sync/class-product-export.php:81
+msgid "Enter the exact SKU of an existing supported WooCommerce product."
+msgstr ""
+
+#: includes/sync/class-product-export.php:84
+msgid "You do not have permission to export this product."
+msgstr ""
+
+#: includes/sync/class-product-export.php:87
+msgid ""
+"This product listing changed or is imported from Magento. Reload the export "
+"list."
+msgstr ""
+
+#: includes/sync/class-product-export.php:100
+msgid ""
+"This product has an unfinished attribute import. Retry its import before "
+"exporting so saved attribute ownership can recover."
+msgstr ""
+
+#: includes/sync/class-product-export.php:116
+msgid ""
+"The saved export no longer matches this product or store view. Review the "
+"previous export before continuing."
+msgstr ""
+
+#: includes/sync/class-product-export.php:120
+msgid ""
+"The original product link changed during replacement. Review the link "
+"before retrying."
+msgstr ""
+
+#: includes/sync/class-product-export.php:125
+msgid ""
+"Review the previous update and export this product individually to verify "
+"its Magento link."
+msgstr ""
+
+#: includes/sync/class-product-export.php:134
+msgid ""
+"The original WooCommerce and Magento product link could not be verified. "
+"Review the linked product before exporting."
+msgstr ""
+
+#: includes/sync/class-product-export.php:144
+msgid ""
+"A previous update was not confirmed. Review the linked Magento product "
+"before updating it again."
+msgstr ""
+
+#: includes/sync/class-product-export.php:148
+msgid ""
+"This product no longer has a confirmed export link. Reload the export list "
+"and review its status."
+msgstr ""
+
+#: includes/sync/class-product-export.php:196
+msgid ""
+"This product type changed after the previous export. Review its Magento "
+"identity first."
+msgstr ""
+
+#: includes/sync/class-product-export.php:211
+msgid ""
+"The original Magento product exists again. Review both products before "
+"continuing."
+msgstr ""
+
+#: includes/sync/class-product-export.php:214
+msgid "Enable updates in Export Mapping before changing a linked Magento SKU."
+msgstr ""
+
+#: includes/sync/class-product-export.php:237
+msgid "The product changed during verification. Refresh the product and try again."
+msgstr ""
+
+#: includes/sync/class-product-export.php:251
+msgid "The export changed during verification. Refresh the product and try again."
+msgstr ""
+
+#: includes/sync/class-product-export.php:256
+msgid "This Magento product already has a WooCommerce link."
+msgstr ""
+
+#: includes/sync/class-product-export.php:265
+msgid "The confirmed Magento product no longer matches the saved identity."
+msgstr ""
+
+#: includes/sync/class-product-export.php:277
+msgid ""
+"This SKU conflicts with an unlinked, renamed, deleted or unsupported "
+"Magento product. Export only creates a new SKU or updates an existing "
+"connector link."
+msgstr ""
+
+#: includes/sync/class-product-export.php:289
+msgid "This export requires creation or updates that are disabled in Mapping."
+msgstr ""
+
+#: includes/sync/class-product-export.php:296 includes/sync/class-queue.php:518
+msgid ""
+"Magento base currency must match WooCommerce currency. No currency "
+"conversion is performed."
+msgstr ""
+
+#: includes/sync/class-product-export.php:313
+msgid ""
+"Choose an existing Magento product tax class in Export Mapping or Edit "
+"listing."
+msgstr ""
+
+#: includes/sync/class-product-export.php:379
+msgid ""
+"Enable Stores > Attributes > Product in the Magento integration API "
+"permissions, then reauthorize the integration and update its credentials."
+msgstr ""
+
+#: includes/sync/class-product-export.php:408
+msgid "Export ownership was lost before writing. Reload and retry."
+msgstr ""
+
+#: includes/sync/class-product-export.php:414
+msgid ""
+"The linked product changed before the update. Reload the product list and "
+"retry."
+msgstr ""
+
+#: includes/sync/class-product-export.php:465
+msgid "The export intent could not be saved. No Magento write was started."
+msgstr ""
+
+#: includes/sync/class-product-export.php:471
+msgid "The product write was rejected; images were not transferred."
+msgstr ""
+
+#: includes/sync/class-product-export.php:482
+msgid ""
+"Magento did not confirm the write. It may have saved the product. A new "
+"export will check the SKU before retrying creation. Unconfirmed updates "
+"require review."
+msgstr ""
+
+#: includes/sync/class-product-export.php:490
+msgid ""
+"Magento returned an unexpected product identity. Review the saved export "
+"intent before continuing."
+msgstr ""
+
+#: includes/sync/class-product-export.php:507
+msgid "Export ownership was lost during confirmation."
+msgstr ""
+
+#: includes/sync/class-product-export.php:513
+msgid ""
+"Magento confirmed the write, but its confirmation could not be saved "
+"locally. Review the saved export intent before continuing."
+msgstr ""
+
+#: includes/sync/class-product-export.php:530
+msgid ""
+"Magento confirmed the export but the local link is pending. Reload and "
+"retry to repair the link."
+msgstr ""
+
+#: includes/sync/class-product-export.php:542
+msgid ""
+"Magento confirmed the export, but its link could not be recorded. Retry to "
+"repair the link without another Magento write."
+msgstr ""
+
+#: includes/sync/class-product-export.php:564
+msgid ""
+"Magento confirmed the export, but local ownership could not be saved. Retry "
+"to repair the link."
+msgstr ""
+
+#: includes/sync/class-product-export.php:567
+msgid ""
+"Magento confirmed the export, but category ownership could not be saved. "
+"Retry to recover without another Magento write."
+msgstr ""
+
+#: includes/sync/class-product-export.php:570
+msgid ""
+"Attribute ownership could not be saved. Retry to recover without another "
+"Magento write."
+msgstr ""
+
+#: includes/sync/class-product-export.php:572
+msgid ""
+"Attribute source baseline could not be saved. Retry to recover without "
+"another Magento write."
+msgstr ""
+
+#: includes/sync/class-product-field-extensions.php:7
+msgid ""
+"The saved advanced field provider is unavailable or its configuration is "
+"invalid."
+msgstr ""
+
+#: includes/sync/class-product-inventory.php:12
+msgid "The saved inventory rule provider is unavailable or invalid."
+msgstr ""
+
+#: includes/sync/class-product-pricing.php:7
+msgid "The saved pricing rule provider is unavailable or invalid."
+msgstr ""
+
+#: includes/sync/class-product-selection.php:28
+msgid ""
+"Select 1–100 distinct, supported products that you can edit. Reload the "
+"list if a product changed."
+msgstr ""
+
+#: includes/sync/class-product-sync-policy.php:14
+msgid "Product excluded from synchronization for this account and direction."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:35
+msgid "Verify your Magento connection before importing products."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:38
+msgid ""
+"Save mappings for this store and reload the import settings before "
+"continuing."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:49 includes/sync/class-queue.php:187
+msgid "This imported product is missing or you cannot edit it."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:54 includes/sync/class-queue.php:192
+msgid ""
+"This product is not a confirmed import for the current store. Reload the "
+"product list."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:58
+msgid "Confirm the source and destination price conventions before importing."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:76
+msgid ""
+"Magento base currency must match the WooCommerce currency. Currency "
+"conversion is not supported."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:79
+msgid "Import ownership was lost. No product write was started; reload and retry."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:86
+msgid ""
+"Import could not finish. Check the WooCommerce product list, then retry the "
+"same SKU. No raw API or credential details are exposed."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:126
+msgid "This Magento product is a variation. Import its configurable parent instead."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:177
+msgid ""
+"The deleted product link no longer matches the Magento ID and SKU. Review "
+"the mapping before importing."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:197
+msgid ""
+"Multiple WooCommerce products claim this Magento identity. Resolve the "
+"duplicate ownership before importing."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:217
+msgid ""
+"The SKU or remote identity conflicts with an existing, deleted, renamed or "
+"unsupported WooCommerce product. No product was changed."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:220
+msgid "You do not have permission to edit this product."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:225
+msgid ""
+"The linked product is in Trash. Restore it in WooCommerce or import it "
+"individually by SKU or Magento ID."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:228
+msgid "You do not have permission to restore this product."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:233
+msgid ""
+"The imported product link changed. Reload the list before updating; no new "
+"product was created."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:241
+msgid ""
+"This product has an unfinished attribute export. Recover or resolve its "
+"export before importing."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:251
+#: includes/sync/class-product-sync.php:420
+msgid "Product tag options must be resolved before import."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:287
+msgid ""
+"This import requires product creation or updates that are disabled in "
+"Mapping."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:299
+msgid ""
+"You do not have permission to publish products. Choose Create for review or "
+"ask an administrator."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:314
+msgid ""
+"The resulting sale price must be below the regular price. Adjust the source "
+"prices or mappings; no product was changed."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:323
+msgid ""
+"Magento inventory must contain a valid stock status and a supported whole "
+"quantity when stock is managed."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:447
+msgid "WooCommerce could not save this product."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:474
+msgid "The product or SKU changed before restoration. Review the product in Trash."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:486
+msgid ""
+"WooCommerce could not restore the linked product with the original SKU. "
+"Check the product before retrying."
+msgstr ""
+
+#: includes/sync/class-product-sync.php:514
+msgid "Category metadata must be resolved before importing."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:22
+#: includes/sync/class-product-tags.php:24
+msgid "Magento returned invalid product attributes for tags."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:26
+msgid "Magento returned duplicate tags attributes."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:31
+msgid "Magento returned invalid product tags or more than 100 tags."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:34
+msgid "Magento returned an invalid tag option ID."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:42
+msgid "A valid Magento attribute set is required for product tags."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:46
+msgid ""
+"Add the Magento tags attribute to this product attribute set before "
+"synchronizing tags."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:49
+msgid ""
+"Create a Multiple Select product attribute with code tags in Magento before "
+"synchronizing tags."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:51
+msgid "Magento tags must be a Multiple Select product attribute."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:52
+msgid "The Magento tags attribute does not support this product type."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:55
+msgid "Magento returned invalid tag options."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:58
+msgid "Magento returned invalid or duplicate tag options."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:70
+msgid "A Magento tag option is missing or its label is ambiguous."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:78
+msgid "Product tag assignment permission or operation ownership was lost."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:81
+msgid "Invalid product tag label."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:84
+msgid "You do not have permission to create product tags."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:90
+msgid ""
+"A WooCommerce tag has a conflicting label or slug. Match the tag names "
+"before importing."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:93
+msgid "Product tag operation ownership was lost."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:102
+msgid "A product can synchronize up to 100 tags."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:108
+msgid ""
+"Magento has an unknown destination tag option. Review the product before "
+"exporting."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:111
+msgid "A WooCommerce product tag could not be read."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:113
+#. translators: %s: tag name.
+msgid ""
+"Magento tags must contain exactly one option named \"%s\". Add or correct "
+"it before exporting."
+msgstr ""
+
+#: includes/sync/class-product-tags.php:117
+msgid "The combined destination tags exceed 100 options."
+msgstr ""
+
+#: includes/sync/class-product-types.php:13
+msgid "The saved product type provider is unavailable or invalid."
+msgstr ""
+
+#: includes/sync/class-publication-status.php:40
+msgid "Save valid product status settings before synchronizing."
+msgstr ""
+
+#: includes/sync/class-publication-status.php:54
+msgid ""
+"Source product status is missing or unsupported. No publication status can "
+"be matched; review the source product or use Create for review."
+msgstr ""
+
+#: includes/sync/class-queue.php:94
+msgid "The initiating user no longer has permission to import products."
+msgstr ""
+
+#: includes/sync/class-queue.php:99
+msgid "Verify the Magento connection before importing."
+msgstr ""
+
+#: includes/sync/class-queue.php:102
+msgid ""
+"The connection or mappings changed. Start a new import using the current "
+"settings."
+msgstr ""
+
+#: includes/sync/class-queue.php:117
+msgid "Provide a list of up to 50 Magento SKUs or IDs."
+msgstr ""
+
+#: includes/sync/class-queue.php:122
+msgid "Each Magento product ID must be a positive integer."
+msgstr ""
+
+#: includes/sync/class-queue.php:127
+msgid "Enter valid Magento SKUs of up to 191 bytes each."
+msgstr ""
+
+#: includes/sync/class-queue.php:165
+msgid "Choose an import mode and provide its SKU or Magento ID when required."
+msgstr ""
+
+#: includes/sync/class-queue.php:169
+msgid "Product updates require a valid WooCommerce product ID and Magento SKU."
+msgstr ""
+
+#: includes/sync/class-queue.php:197
+msgid ""
+"An import is already queued or running. Wait for it to finish or stop it "
+"first."
+msgstr ""
+
+#: includes/sync/class-queue.php:213
+msgid "The import was saved but could not be scheduled. Resume it to try again."
+msgstr ""
+
+#: includes/sync/class-queue.php:217
+msgid ""
+"The import job could not be saved or scheduled. Reload to check its status "
+"before trying again."
+msgstr ""
+
+#: includes/sync/class-queue.php:232
+msgid "This import job is not available for the current Magento store."
+msgstr ""
+
+#: includes/sync/class-queue.php:265
+msgid "Only a finished or stopped import can be cleared."
+msgstr ""
+
+#: includes/sync/class-queue.php:273
+msgid "Stop the active import before resuming or retrying another job."
+msgstr ""
+
+#: includes/sync/class-queue.php:289
+msgid "This action is not available for the current import job."
+msgstr ""
+
+#: includes/sync/class-queue.php:297
+msgid "The import could not be scheduled. Resume it to try again."
+msgstr ""
+
+#: includes/sync/class-queue.php:354
+msgid ""
+"Import processing was interrupted. Review the item details and resume the "
+"job."
+msgstr ""
+
+#: includes/sync/class-queue.php:406 includes/sync/class-queue.php:457
+msgid "Magento returned an invalid product identity."
+msgstr ""
+
+#: includes/sync/class-queue.php:447
+msgid ""
+"The previous worker stopped before confirming this item. Review it and use "
+"Retry failed; saved identity prevents duplicate products."
+msgstr ""
+
+#: includes/sync/class-queue.php:492
+msgid ""
+"The Magento product identity changed after it was queued. No product was "
+"imported."
+msgstr ""
+
+#: includes/sync/class-queue.php:503
+msgid ""
+"This Magento child belongs to multiple configurable parents and cannot be "
+"imported safely."
+msgstr ""
+
+#: includes/sync/class-queue.php:507
+#. translators: %s: Magento parent SKU.
+msgid ""
+"This child is imported through configurable parent \"%s\". Import that "
+"parent to create or update its variation."
+msgstr ""
+
+#: includes/sync/class-queue.php:535
+msgid "Product imported successfully."
+msgstr ""
+
+#: includes/sync/class-queue.php:557
+#. translators: %s: Magento product type.
+msgid ""
+"Product type \"%s\" is not supported. Only simple and configurable products "
+"can be imported."
+msgstr ""
+
+#: includes/sync/class-queue.php:568
+msgid "A product or connection operation is in progress. Try again shortly."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:17
+#. translators: 1: attribute code, 2: WooCommerce label, 3: Magento label.
+msgid ""
+"Variation attribute \"%1$s\", WooCommerce option \"%2$s\": Magento must "
+"contain exactly one option labelled \"%3$s\". Use identical option labels "
+"in both stores."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:27
+msgid ""
+"Shared parent inventory cannot be split between Magento variations. Exclude "
+"stock quantity from Export Mapping or manage stock separately on each "
+"WooCommerce variation."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:58
+#. translators: 1: Magento attribute set ID, 2: variation attribute name.
+msgid ""
+"Magento attribute set %1$d must contain one matching attribute for "
+"\"%2$s\". Choose an attribute set containing all variation attributes, or "
+"add the missing attribute in Magento."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:65
+msgid ""
+"This Magento variation attribute has an explicit mapping to a different "
+"WooCommerce attribute. Use that mapped attribute."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:194
+msgid ""
+"This variable product has no Magento parent and new product creation is "
+"disabled in Export Mapping."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:225
+msgid ""
+"Variable export is incomplete: missing variations were skipped because "
+"creation is disabled. Enable new product creation in Export Mapping and "
+"retry."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:229
+msgid "Existing records were skipped because export updates are disabled."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:233
+msgid ""
+"Variable export completed. See individual variation outcomes for skipped "
+"records."
+msgstr ""
+
+#: includes/sync/class-variable-export.php:236
+msgid ""
+"Variable export requires unique physical variation SKUs, explicit unique "
+"combinations, and unambiguous existing global select attributes and option "
+"labels in the Magento attribute set."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:27
+msgid "A configurable product must have between 1 and 100 supported variations."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:32
+msgid "Magento returned invalid variation links."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:37
+msgid "Magento returned an incomplete set of variations. No products were changed."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:45
+msgid "Magento returned an invalid variation."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:53
+msgid ""
+"A variation identity changed while loading the group. No products were "
+"changed."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:65
+msgid ""
+"A variation must belong to exactly one configurable parent. Shared Magento "
+"children cannot be imported."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:76
+msgid "Magento returned an invalid configurable parent identity."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:80
+msgid ""
+"Magento returned incomplete configurable options or more than 100 "
+"variations."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:85
+msgid "Magento returned an invalid configurable attribute."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:91
+msgid "Each configurable attribute must have unique metadata in its attribute set."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:96
+msgid "Only unique dropdown configurable attributes are supported."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:101
+msgid "Magento returned invalid attribute options."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:108
+msgid "Variation option labels must be non-empty and unique after normalization."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:120
+msgid "Variations must be simple products with distinct IDs and SKUs."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:129
+msgid "Every variation must specify a known value for each configurable attribute."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:135
+msgid "Duplicate variation combinations cannot be imported."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:170
+msgid "Mapped variation attributes overlap. Review Attribute Mapping."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:182
+msgid ""
+"The linked WooCommerce product is not a variable product. No type "
+"conversion was made."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:199
+msgid ""
+"A variation combination is already occupied by another WooCommerce "
+"variation. Reconcile combination changes before importing; no variations "
+"were changed."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:214
+msgid ""
+"An existing variation has incompatible or wildcard attributes. Reconcile it "
+"before importing."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:219
+msgid ""
+"An incoming combination conflicts with a retained WooCommerce variation. "
+"Reconcile the old variation before importing; none were deleted."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:235
+msgid ""
+"The configurable attributes changed. Reconcile the existing variation "
+"attributes before importing."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:241
+msgid ""
+"Existing taxonomy attributes cannot be replaced by imported variation "
+"attributes."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:292
+msgid "Enable updates to add new options to the existing parent."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:308
+msgid "Import ownership was lost. Retry the group to finish safely."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:325
+msgid "You cannot publish this variable product."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:332
+#. translators: 1: created variations, 2: updated, 3: skipped, 4: failed.
+msgid "Variations: %1$d created, %2$d updated, %3$d skipped, %4$d failed."
+msgstr ""
+
+#: includes/sync/class-variable-import.php:340
+msgid "The group is incomplete. Correct the failed variations and retry the parent."
+msgstr ""
+
+#. Description of the plugin/theme
+msgid ""
+"Import Magento products and CMS pages, export WooCommerce products, and "
+"update linked records."
+msgstr ""
+
+#. Author of the plugin/theme
+msgid "Webkul"
+msgstr ""
+
+#. Author URI of the plugin/theme
+msgid "https://webkul.com/"
+msgstr ""
+
+#: src/admin/extensions.js:106
+msgid "This extension could not be displayed. Contact the extension developer."
+msgstr ""
+
+#: src/admin/index.js:31
+#: src/wizard/index.js:27
+msgid "Account"
+msgstr ""
+
+#: src/admin/index.js:36
+#: src/components/deletion.js:15
+msgid "Products"
+msgstr ""
+
+#: src/admin/index.js:41
+#: src/admin/tabs/dashboard.js:163
+msgid "Mapping"
+msgstr ""
+
+#: src/admin/index.js:46
+msgid "CMS Pages"
+msgstr ""
+
+#: src/admin/index.js:51
+msgid "Logs"
+msgstr ""
+
+#: src/admin/index.js:91
+msgid "Lite"
+msgstr ""
+
+#: src/admin/index.js:95
+msgid "Magento ⇄ WooCommerce"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:114
+msgid "Could not change the page import job. Refresh and try again."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:126
+msgid "Select pages"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:126
+msgid "Select all pages on this screen"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:126
+#: src/components/imported-products.js:214
+msgid "Select %s"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:127
+msgid "Title"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:127
+msgid "Edit"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:127
+msgid "Preview"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:128
+#: src/admin/tabs/logs.js:172
+#: src/components/deletion.js:195
+#: src/components/import-job-progress.js:83
+#: src/components/imported-products.js:269
+msgid "Magento ID"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:129
+#: src/components/import-job-progress.js:83
+msgid "Identifier"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:130
+msgid "Magento status"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:130
+msgid "Active"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:130
+msgid "Inactive"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:131
+msgid "Import status"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:131
+#: src/components/imported-products.js:119
+msgid "Imported"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:131
+msgid "Not imported"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:132
+msgid "WordPress status"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:133
+#: src/components/imported-products.js:306
+msgid "Actions"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:133
+#: src/components/imported-products.js:348
+msgid "Update"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:133
+#: src/admin/tabs/logs.js:154
+#: src/components/recent-activity.js:34
+msgid "Import"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:137
+msgid "Checking page imports…"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:141
+msgid "Magento CMS pages"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:143
+msgid ""
+"Import CMS pages from your connected Magento store as WordPress drafts. "
+"Updates replace the linked page’s title and content while preserving its "
+"slug and publication status."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:144
+msgid ""
+"Magento widgets, layout instructions and media directives are not "
+"converted. Review content and compatibility warnings before publishing."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:147
+msgid "Search CMS pages"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:148
+#: src/components/imported-products.js:444
+msgid "Search"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:149
+#: src/admin/tabs/logs.js:252
+#: src/admin/tabs/mapping.js:279
+#: src/admin/tabs/settings.js:104
+#: src/components/attribute-mapping.js:80
+#: src/components/category-image-jobs.js:105
+#: src/components/dashboard-activity.js:38
+#: src/components/deletion.js:187
+#: src/components/export-creation-settings.js:458
+#: src/components/export-job.js:193
+#: src/components/import-job.js:666
+#: src/components/imported-products.js:459
+#: src/components/media-status.js:59
+#: src/components/performance-settings.js:53
+#: src/components/product-category-mapping.js:94
+#: src/components/product-export.js:418
+#: src/components/queue-results.js:22
+#: src/components/sync-settings.js:236
+msgid "Retry"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:15
+#: src/components/imported-products.js:258
+msgid "Published"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:154
+msgid "Import selected"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:156
+#: src/components/import-job.js:471
+msgid "Import All"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:158
+msgid "Loading CMS pages…"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:159
+msgid "CMS page listing"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:16
+#: src/components/imported-products.js:259
+msgid "Draft"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:160
+msgid "No CMS pages found."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:166
+msgid "Confirm CMS page import"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:167
+msgid ""
+"Import all CMS pages accessible in the connected store? Search filters do "
+"not limit Import All."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:167
+#. translators: %d: selected pages.
+msgid "Import or update %d selected CMS pages?"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:168
+msgid ""
+"New WordPress pages are created as drafts. Existing linked pages keep their "
+"publication status and slug, but their title and content may be replaced. "
+"Review any local edits before continuing."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:169
+msgid ""
+"Unsupported Magento widgets, media and layout instructions require manual "
+"review. This import does not download images."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:17
+#: src/components/imported-products.js:260
+msgid "Pending review"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:170
+#: src/admin/tabs/logs.js:414
+#: src/admin/tabs/mapping.js:273
+#: src/components/account-form.js:420
+#: src/components/deletion.js:265
+#: src/components/export-job.js:270
+#: src/components/import-job.js:637
+msgid "Cancel"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:170
+#: src/components/import-job.js:647
+msgid "Confirm import"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:18
+#: src/components/imported-products.js:261
+msgid "Private"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:19
+#: src/components/imported-products.js:262
+msgid "Scheduled"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:20
+msgid "Trash"
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:70
+msgid "Could not load Magento CMS pages."
+msgstr ""
+
+#: src/admin/tabs/cms-pages.js:97
+msgid ""
+"Could not refresh page import progress. Background processing may still be "
+"running."
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:103
+msgid "Exports (7 days)"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:110
+msgid "Synced (7 days)"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:118
+msgid "Errors (7 days)"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:143
+msgid "Quick actions"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:154
+msgid "Product sync"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:172
+msgid "Setup wizard"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:52
+msgid "Could not load dashboard activity."
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:74
+msgid "Loading activity…"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:88
+msgid "Connected accounts"
+msgstr ""
+
+#: src/admin/tabs/dashboard.js:96
+msgid "Imports (7 days)"
+msgstr ""
+
+#: src/admin/tabs/logs.js:151
+msgid "Direction"
+msgstr ""
+
+#: src/admin/tabs/logs.js:155
+#: src/components/imported-products.js:348
+#: src/components/recent-activity.js:34
+msgid "Export"
+msgstr ""
+
+#: src/admin/tabs/logs.js:164
+#: src/components/deletion.js:194
+msgid "WooCommerce ID"
+msgstr ""
+
+#: src/admin/tabs/logs.js:180
+msgid "Message"
+msgstr ""
+
+#: src/admin/tabs/logs.js:185
+msgid "Time"
+msgstr ""
+
+#: src/admin/tabs/logs.js:196
+msgid "Sync logs"
+msgstr ""
+
+#: src/admin/tabs/logs.js:204
+#. translators: %d: log entries.
+msgid "%d entry"
+msgid_plural "%d entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/admin/tabs/logs.js:221
+msgid "Export CSV"
+msgstr ""
+
+#: src/admin/tabs/logs.js:234
+msgid "Clear all"
+msgstr ""
+
+#: src/admin/tabs/logs.js:263
+msgid "Search logs"
+msgstr ""
+
+#: src/admin/tabs/logs.js:267
+msgid "Product ID, Magento ID, SKU or text"
+msgstr ""
+
+#: src/admin/tabs/logs.js:276
+#: src/components/imported-products.js:255
+msgid "Status"
+msgstr ""
+
+#: src/admin/tabs/logs.js:285
+msgid "All statuses"
+msgstr ""
+
+#: src/admin/tabs/logs.js:292
+#: src/components/log-ui.js:20
+msgid "Success"
+msgstr ""
+
+#: src/admin/tabs/logs.js:299
+#: src/components/log-ui.js:21
+msgid "Error"
+msgstr ""
+
+#: src/admin/tabs/logs.js:308
+msgid "Object"
+msgstr ""
+
+#: src/admin/tabs/logs.js:317
+msgid "All objects"
+msgstr ""
+
+#: src/admin/tabs/logs.js:32
+msgid "Sync Logs"
+msgstr ""
+
+#: src/admin/tabs/logs.js:324
+#: src/components/import-job-progress.js:83
+#: src/components/imported-products.js:218
+msgid "Product"
+msgstr ""
+
+#: src/admin/tabs/logs.js:333
+msgid "From"
+msgstr ""
+
+#: src/admin/tabs/logs.js:342
+msgid "To"
+msgstr ""
+
+#: src/admin/tabs/logs.js:354
+msgid "Filter"
+msgstr ""
+
+#: src/admin/tabs/logs.js:374
+msgid "No log entries"
+msgstr ""
+
+#: src/admin/tabs/logs.js:380
+msgid "Entries appear when products are imported or exported."
+msgstr ""
+
+#: src/admin/tabs/logs.js:392
+msgid "Clear all logs?"
+msgstr ""
+
+#: src/admin/tabs/logs.js:403
+msgid ""
+"Delete all logs for the current Magento store, including entries hidden by "
+"filters? Dashboard activity will also be cleared. Products and product "
+"links are kept."
+msgstr ""
+
+#: src/admin/tabs/logs.js:426
+msgid "Clear logs"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:169
+msgid "Mappings saved. No products or categories were changed."
+msgstr ""
+
+#: src/admin/tabs/mapping.js:177
+msgid "Could not save mappings."
+msgstr ""
+
+#: src/admin/tabs/mapping.js:190
+msgid "Loading mappings…"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:205
+msgid "Retry loading mappings"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:244
+msgid "Save Attribute Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:245
+msgid "Save Import Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:249
+msgid "Save Export Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:253
+msgid "Save Category Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:260
+msgid "Save Mappings"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:284
+msgid "Unsaved changes in this tab."
+msgstr ""
+
+#: src/admin/tabs/mapping.js:301
+msgid "Import Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:309
+msgid "Export Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:317
+msgid "Category Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:324
+msgid "Attribute Mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:341
+msgid "Store changed. Review and save the default mappings."
+msgstr ""
+
+#: src/admin/tabs/mapping.js:351
+msgid "Product field mapping"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:358
+msgid "Product mapping settings"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:381
+#. translators: %s: destination field label.
+msgid "Include %s"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:417
+#. translators: %s: destination field label.
+msgid "Source for %s"
+msgstr ""
+
+#: src/admin/tabs/mapping.js:458
+msgid "Stock safeguards apply when included. Prices are copied without conversion."
+msgstr ""
+
+#: src/admin/tabs/mapping.js:62
+msgid "Could not load mappings."
+msgstr ""
+
+#: src/admin/tabs/products.js:100
+msgid "Export Products"
+msgstr ""
+
+#: src/admin/tabs/products.js:46
+msgid ""
+"Product update queued. Follow import progress above; you can leave this "
+"page."
+msgstr ""
+
+#: src/admin/tabs/products.js:52
+msgid "Could not update this product. Reload the list and try again."
+msgstr ""
+
+#: src/admin/tabs/products.js:93
+msgid "Import Products"
+msgstr ""
+
+#: src/admin/tabs/settings.js:113
+msgid "Logging settings saved."
+msgstr ""
+
+#: src/admin/tabs/settings.js:132
+msgid "Keep logs for (days)"
+msgstr ""
+
+#: src/admin/tabs/settings.js:136
+msgid "0 keeps logs forever."
+msgstr ""
+
+#: src/admin/tabs/settings.js:146
+msgid "Log successful syncs"
+msgstr ""
+
+#: src/admin/tabs/settings.js:150
+msgid "Errors are always logged."
+msgstr ""
+
+#: src/admin/tabs/settings.js:160
+msgid "Debug mode"
+msgstr ""
+
+#: src/admin/tabs/settings.js:164
+msgid ""
+"Also writes every sync to WooCommerce → Status → Logs (source "
+"\"webkul-data-sync-for-magento-and-woocommerce\")."
+msgstr ""
+
+#: src/admin/tabs/settings.js:176
+#: src/components/sync-settings.js:222
+msgid "Save settings"
+msgstr ""
+
+#: src/admin/tabs/settings.js:195
+msgid "Import settings"
+msgstr ""
+
+#: src/admin/tabs/settings.js:202
+msgid "Export settings"
+msgstr ""
+
+#: src/admin/tabs/settings.js:209
+msgid "Logs & debugging"
+msgstr ""
+
+#: src/admin/tabs/settings.js:216
+msgid "Performance"
+msgstr ""
+
+#: src/admin/tabs/settings.js:227
+msgid "Uninstall"
+msgstr ""
+
+#: src/components/account-form.js:115
+msgid "Connection verified."
+msgstr ""
+
+#: src/components/account-form.js:116
+msgid "Saved. Test the saved connection to verify access."
+msgstr ""
+
+#: src/components/account-form.js:127
+msgid ""
+"Connection verified for store-view and catalog reads. Synchronization "
+"permissions will be checked in later phases."
+msgstr ""
+
+#: src/components/account-form.js:140
+msgid "Disconnected. Saved credentials were removed from WordPress."
+msgstr ""
+
+#: src/components/account-form.js:165
+msgid "Save & verify connection"
+msgstr ""
+
+#: src/components/account-form.js:167
+msgid "Save connection"
+msgstr ""
+
+#: src/components/account-form.js:171
+msgid "Save and continue"
+msgstr ""
+
+#: src/components/account-form.js:185
+msgid "Test connection"
+msgstr ""
+
+#: src/components/account-form.js:197
+msgid "Disconnect"
+msgstr ""
+
+#: src/components/account-form.js:215
+msgid "Magento store connection"
+msgstr ""
+
+#: src/components/account-form.js:225
+#: src/components/accounts-card.js:80
+msgid "Connected"
+msgstr ""
+
+#: src/components/account-form.js:229
+#: src/components/accounts-card.js:84
+msgid "Not Connected"
+msgstr ""
+
+#: src/components/account-form.js:237
+msgid "Last successful test (UTC):"
+msgstr ""
+
+#: src/components/account-form.js:24
+msgid "Consumer key"
+msgstr ""
+
+#: src/components/account-form.js:264
+msgid "Connection details"
+msgstr ""
+
+#: src/components/account-form.js:272
+msgid "Magento root URL"
+msgstr ""
+
+#: src/components/account-form.js:28
+msgid "Consumer secret"
+msgstr ""
+
+#: src/components/account-form.js:285
+msgid "Public HTTPS store URL, without /rest. Example: https://store.example.com"
+msgstr ""
+
+#: src/components/account-form.js:291
+msgid "Store-view code"
+msgstr ""
+
+#: src/components/account-form.js:303
+msgid ""
+"Use the exact store-view code, such as default. Disconnect before changing "
+"stores."
+msgstr ""
+
+#: src/components/account-form.js:312
+msgid ""
+"To change saved store details, open Manage and disconnect the current store "
+"first."
+msgstr ""
+
+#: src/components/account-form.js:32
+msgid "Access token"
+msgstr ""
+
+#: src/components/account-form.js:320
+msgid "Manage saved store"
+msgstr ""
+
+#: src/components/account-form.js:331
+msgid ""
+"Saved credentials are shown with their prefix and the remaining characters "
+"hidden. Choose Replace credentials to enter new values."
+msgstr ""
+
+#: src/components/account-form.js:335
+msgid ""
+"All four credentials are required to connect to Magento. You can save store "
+"details as a draft and add credentials later."
+msgstr ""
+
+#: src/components/account-form.js:36
+msgid "Access token secret"
+msgstr ""
+
+#: src/components/account-form.js:365
+msgid "Cancel replacement"
+msgstr ""
+
+#: src/components/account-form.js:366
+msgid "Replace credentials"
+msgstr ""
+
+#: src/components/account-form.js:371
+msgid "Enter all four integration credentials to save a replacement."
+msgstr ""
+
+#: src/components/account-form.js:384
+msgid "Save your changes before testing."
+msgstr ""
+
+#: src/components/account-form.js:393
+msgid "Processing connection request…"
+msgstr ""
+
+#: src/components/account-form.js:403
+msgid "Disconnect this store?"
+msgstr ""
+
+#: src/components/account-form.js:410
+msgid ""
+"This removes the saved credentials and current field mapping from "
+"WordPress. Imported products, pages and historical records stay intact. To "
+"revoke remote access, disable the integration in Magento as well."
+msgstr ""
+
+#: src/components/account-form.js:430
+msgid "Confirm disconnect"
+msgstr ""
+
+#: src/components/account-form.js:69
+msgid "Loading connection…"
+msgstr ""
+
+#: src/components/account-form.js:81
+#: src/components/accounts-card.js:47
+#: src/wizard/index.js:154
+msgid "Retry loading"
+msgstr ""
+
+#: src/components/accounts-card.js:110
+msgid "Manage connection"
+msgstr ""
+
+#: src/components/accounts-card.js:21
+msgid "Magento accounts"
+msgstr ""
+
+#: src/components/accounts-card.js:27
+msgid "Manage"
+msgstr ""
+
+#: src/components/accounts-card.js:37
+msgid "Loading account…"
+msgstr ""
+
+#: src/components/accounts-card.js:59
+msgid "Your Magento store"
+msgstr ""
+
+#: src/components/accounts-card.js:63
+msgid "Connect your Magento store"
+msgstr ""
+
+#: src/components/accounts-card.js:95
+msgid "Resume setup"
+msgstr ""
+
+#: src/components/accounts-card.js:99
+msgid "Start setup"
+msgstr ""
+
+#: src/components/attribute-mapping.js:13
+msgid "Saved selection: %s (reload to verify)"
+msgstr ""
+
+#: src/components/attribute-mapping.js:37
+msgid "Attribute mapping %d"
+msgstr ""
+
+#: src/components/attribute-mapping.js:41
+msgid "WooCommerce attribute"
+msgstr ""
+
+#: src/components/attribute-mapping.js:43
+msgid "Magento attribute"
+msgstr ""
+
+#: src/components/attribute-mapping.js:46
+msgid "Loading attribute options…"
+msgstr ""
+
+#: src/components/attribute-mapping.js:51
+msgid "WooCommerce option %d"
+msgstr ""
+
+#: src/components/attribute-mapping.js:53
+msgid "Magento option %d"
+msgstr ""
+
+#: src/components/attribute-mapping.js:54
+#: src/components/category-mapping.js:183
+#: src/components/export-creation-settings.js:407
+#: src/components/product-category-mapping.js:112
+msgid "Remove"
+msgstr ""
+
+#: src/components/attribute-mapping.js:54
+msgid "Remove option"
+msgstr ""
+
+#: src/components/attribute-mapping.js:56
+msgid "Add option mapping"
+msgstr ""
+
+#: src/components/attribute-mapping.js:68
+#: src/components/product-category-mapping.js:81
+msgid "The connection changed. Reload mappings."
+msgstr ""
+
+#: src/components/attribute-mapping.js:76
+msgid "Product attribute mapping"
+msgstr ""
+
+#: src/components/attribute-mapping.js:77
+msgid ""
+"Matching names sync automatically. Add mappings for different names or "
+"options."
+msgstr ""
+
+#: src/components/attribute-mapping.js:82
+msgid "Loading attributes…"
+msgstr ""
+
+#: src/components/attribute-mapping.js:86
+msgid "Add attribute mapping"
+msgstr ""
+
+#: src/components/category-image-jobs.js:101
+msgid "Connect Magento and save at least one category pair to begin."
+msgstr ""
+
+#: src/components/category-image-jobs.js:102
+msgid "Replace existing destination category images"
+msgstr ""
+
+#: src/components/category-image-jobs.js:104
+msgid "Import category images"
+msgstr ""
+
+#: src/components/category-image-jobs.js:107
+msgid "Loading category image progress…"
+msgstr ""
+
+#: src/components/category-image-jobs.js:107
+msgid "Saving queue request…"
+msgstr ""
+
+#: src/components/category-image-jobs.js:109
+msgid "Category image import"
+msgstr ""
+
+#: src/components/category-image-jobs.js:112
+#. translators: 1: processed categories, 2: total categories.
+msgid "Processed %1$d of %2$d categories."
+msgstr ""
+
+#: src/components/category-image-jobs.js:113
+msgid "Category image progress"
+msgstr ""
+
+#: src/components/category-image-jobs.js:120
+msgid "Stop"
+msgstr ""
+
+#: src/components/category-image-jobs.js:121
+msgid "Resume"
+msgstr ""
+
+#: src/components/category-image-jobs.js:122
+#: src/components/deletion.js:31
+#: src/components/import-job-progress.js:77
+msgid "Retry failed"
+msgstr ""
+
+#: src/components/category-image-jobs.js:123
+#: src/components/deletion.js:258
+#: src/components/import-job-progress.js:76
+msgid "Clear finished"
+msgstr ""
+
+#: src/components/category-image-jobs.js:126
+msgid "Category"
+msgstr ""
+
+#: src/components/category-image-jobs.js:126
+#: src/components/deletion.js:197
+#: src/components/import-job-progress.js:83
+msgid "Result"
+msgstr ""
+
+#: src/components/category-image-jobs.js:126
+#: src/components/deletion.js:198
+#: src/components/import-job-progress.js:83
+msgid "Details"
+msgstr ""
+
+#: src/components/category-image-jobs.js:128
+#: src/components/deletion.js:208
+#: src/components/import-job-progress.js:87
+msgid "No records match this status."
+msgstr ""
+
+#: src/components/category-image-jobs.js:132
+#: src/components/deletion.js:144
+msgid "Previous"
+msgstr ""
+
+#: src/components/category-image-jobs.js:133
+#: src/components/import-job-progress.js:92
+#. translators: 1: current page, 2: total pages.
+msgid "Page %1$d of %2$d"
+msgstr ""
+
+#: src/components/category-image-jobs.js:134
+#: src/components/deletion.js:146
+msgid "Next"
+msgstr ""
+
+#: src/components/category-image-jobs.js:42
+msgid "Could not load category image progress."
+msgstr ""
+
+#: src/components/category-image-jobs.js:57
+msgid "Could not refresh category image progress."
+msgstr ""
+
+#: src/components/category-image-jobs.js:77
+msgid ""
+"Could not change the category image queue. Refresh progress before trying "
+"again."
+msgstr ""
+
+#: src/components/category-image-jobs.js:84
+#: src/components/import-job-progress.js:20
+msgid "Updated"
+msgstr ""
+
+#: src/components/category-image-jobs.js:85
+#: src/components/deletion.js:153
+#: src/components/import-job-progress.js:22
+msgid "Skipped"
+msgstr ""
+
+#: src/components/category-image-jobs.js:86
+#: src/components/dashboard-activity.js:109
+#: src/components/deletion.js:154
+#: src/components/import-job-progress.js:23
+msgid "Failed"
+msgstr ""
+
+#: src/components/category-image-jobs.js:92
+#: src/components/import-job-progress.js:14
+msgid "Processing"
+msgstr ""
+
+#: src/components/category-image-jobs.js:92
+#: src/components/deletion.js:217
+#: src/components/import-job-progress.js:12
+msgid "Queued"
+msgstr ""
+
+#: src/components/category-image-jobs.js:92
+msgid "Stopping"
+msgstr ""
+
+#: src/components/category-image-jobs.js:93
+#: src/components/import-job-progress.js:15
+msgid "Paused"
+msgstr ""
+
+#: src/components/category-image-jobs.js:93
+#: src/components/deletion.js:221
+#: src/components/import-job-progress.js:17
+msgid "Stopped"
+msgstr ""
+
+#: src/components/category-image-jobs.js:94
+msgid "Completed with errors"
+msgstr ""
+
+#: src/components/category-image-jobs.js:94
+#: src/components/deletion.js:219
+#: src/components/import-job-progress.js:18
+msgid "Completed"
+msgstr ""
+
+#: src/components/category-image-jobs.js:97
+msgid "Category image synchronization"
+msgstr ""
+
+#: src/components/category-image-jobs.js:98
+msgid "Import images for saved category mappings in the background."
+msgstr ""
+
+#: src/components/category-image-jobs.js:99
+msgid "Save the category mapping before starting image synchronization."
+msgstr ""
+
+#: src/components/category-mapping.js:105
+#. translators: %d: category row number.
+msgid "Magento category ID %d"
+msgstr ""
+
+#: src/components/category-mapping.js:124
+#. translators: %d: category row number.
+msgid "WooCommerce category %d"
+msgstr ""
+
+#: src/components/category-mapping.js:134
+msgid "Choose a category"
+msgstr ""
+
+#: src/components/category-mapping.js:152
+#. translators: %d: saved WooCommerce category ID.
+msgid "Category #%d (not loaded)"
+msgstr ""
+
+#: src/components/category-mapping.js:176
+#. translators: %d: category row number.
+msgid "Remove category mapping %d"
+msgstr ""
+
+#: src/components/category-mapping.js:200
+msgid "Add category mapping"
+msgstr ""
+
+#: src/components/category-mapping.js:58
+msgid "Could not load WooCommerce categories."
+msgstr ""
+
+#: src/components/category-mapping.js:84
+msgid "Category image mapping"
+msgstr ""
+
+#: src/components/category-mapping.js:90
+msgid ""
+"Match Magento category IDs with WooCommerce categories to import their "
+"images."
+msgstr ""
+
+#: src/components/connection-context.js:104
+msgid "The connection operation failed. Please retry."
+msgstr ""
+
+#: src/components/connection-context.js:59
+msgid "Could not load the connection. Please retry."
+msgstr ""
+
+#: src/components/dashboard-activity.js:103
+msgid "Synced"
+msgstr ""
+
+#: src/components/dashboard-activity.js:21
+msgid "Last 7 days"
+msgstr ""
+
+#: src/components/dashboard-activity.js:49
+msgid "Sync attempts per day"
+msgstr ""
+
+#: src/components/dashboard-activity.js:57
+#. translators: 1: date, 2: synced count, 3: failed count.
+msgid "%1$s: %2$d synced, %3$d failed"
+msgstr ""
+
+#: src/components/deletion.js:104
+msgid "Could not start the deletion job. Check the queue before trying again."
+msgstr ""
+
+#: src/components/deletion.js:113
+msgid "Review deletion"
+msgstr ""
+
+#: src/components/deletion.js:115
+#: src/components/imported-products.js:74
+msgid "%d selected"
+msgstr ""
+
+#: src/components/deletion.js:116
+msgid "Delete from"
+msgstr ""
+
+#: src/components/deletion.js:117
+msgid "Permanently delete locally instead of moving to Trash"
+msgstr ""
+
+#: src/components/deletion.js:118
+msgid "Prevent these records from syncing again"
+msgstr ""
+
+#: src/components/deletion.js:118
+msgid ""
+"You can allow sync again under Logs → Manage sync blocks. Successful "
+"deletions also remove the link."
+msgstr ""
+
+#: src/components/deletion.js:119
+msgid ""
+"Magento deletion is permanent and can affect other store views. The worker "
+"verifies the remote identity before making changes."
+msgstr ""
+
+#: src/components/deletion.js:120
+msgid "Local removal includes all linked variations."
+msgstr ""
+
+#: src/components/deletion.js:121
+msgid "Magento keeps the child SKUs when a variable product is deleted."
+msgstr ""
+
+#: src/components/deletion.js:122
+msgid "Only the Magento coupon code is deleted. Its cart price rule remains."
+msgstr ""
+
+#: src/components/deletion.js:123
+msgid ""
+"This permanently removes the WordPress customer account. Customers with "
+"orders or authored content are protected."
+msgstr ""
+
+#: src/components/deletion.js:124
+msgid ""
+"Only unpaid pending orders are eligible. WooCommerce orders and links stay "
+"in place."
+msgstr ""
+
+#: src/components/deletion.js:125
+msgid "I understand that this action cannot be undone."
+msgstr ""
+
+#: src/components/deletion.js:127
+msgid "No eligible records were found. Nothing was queued."
+msgstr ""
+
+#: src/components/deletion.js:134
+msgid "Starting…"
+msgstr ""
+
+#: src/components/deletion.js:145
+msgid "Page %d"
+msgstr ""
+
+#: src/components/deletion.js:151
+msgid "Pending"
+msgstr ""
+
+#: src/components/deletion.js:16
+#: src/components/performance-settings.js:9
+msgid "Orders"
+msgstr ""
+
+#: src/components/deletion.js:160
+msgid "Stopped before processing."
+msgstr ""
+
+#: src/components/deletion.js:160
+#: src/components/queue-results.js:29
+msgid "Waiting for processing."
+msgstr ""
+
+#: src/components/deletion.js:163
+msgid "Link removed. Both records were kept."
+msgstr ""
+
+#: src/components/deletion.js:164
+msgid "Order canceled in Magento."
+msgstr ""
+
+#: src/components/deletion.js:166
+msgid "Permanently deleted locally."
+msgstr ""
+
+#: src/components/deletion.js:166
+msgid "Moved to Trash."
+msgstr ""
+
+#: src/components/deletion.js:168
+msgid "Child SKU kept in Magento."
+msgstr ""
+
+#: src/components/deletion.js:168
+msgid "Deleted from Magento."
+msgstr ""
+
+#: src/components/deletion.js:17
+#: src/components/performance-settings.js:10
+msgid "Customers"
+msgstr ""
+
+#: src/components/deletion.js:18
+#: src/components/performance-settings.js:11
+msgid "Coupons"
+msgstr ""
+
+#: src/components/deletion.js:19
+#: src/components/performance-settings.js:12
+msgid "CMS pages"
+msgstr ""
+
+#: src/components/deletion.js:191
+msgid "Deletion item details"
+msgstr ""
+
+#: src/components/deletion.js:194
+msgid "WordPress ID"
+msgstr ""
+
+#: src/components/deletion.js:196
+msgid "Action"
+msgstr ""
+
+#: src/components/deletion.js:202
+msgid " (variation of #%d)"
+msgstr ""
+
+#: src/components/deletion.js:208
+msgid "No records found."
+msgstr ""
+
+#: src/components/deletion.js:218
+#: src/components/import-job-progress.js:13
+msgid "Running"
+msgstr ""
+
+#: src/components/deletion.js:22
+msgid "WooCommerce only"
+msgstr ""
+
+#: src/components/deletion.js:220
+#: src/components/imported-products.js:113
+msgid "Needs review"
+msgstr ""
+
+#: src/components/deletion.js:23
+msgid "Magento only"
+msgstr ""
+
+#: src/components/deletion.js:24
+msgid "Both stores"
+msgstr ""
+
+#: src/components/deletion.js:244
+msgid "WordPress only"
+msgstr ""
+
+#: src/components/deletion.js:245
+msgid "(permanent)"
+msgstr ""
+
+#: src/components/deletion.js:25
+msgid "Unlink only — keep both records"
+msgstr ""
+
+#: src/components/deletion.js:255
+#: src/components/import-job-progress.js:73
+msgid "Hide details"
+msgstr ""
+
+#: src/components/deletion.js:255
+#: src/components/import-job-progress.js:73
+msgid "View details"
+msgstr ""
+
+#: src/components/deletion.js:26
+msgid "Cancel pending order in Magento"
+msgstr ""
+
+#: src/components/deletion.js:261
+msgid ""
+"Verify any unconfirmed writes in both stores first. Only failed records "
+"will be retried."
+msgstr ""
+
+#: src/components/deletion.js:262
+msgid ""
+"Manual or scheduled sync may recreate these records. Existing deletions "
+"will remain in effect."
+msgstr ""
+
+#: src/components/deletion.js:263
+msgid "Stop all remaining work permanently. Completed changes will stay in place."
+msgstr ""
+
+#: src/components/deletion.js:280
+msgid "Background deletion progress"
+msgstr ""
+
+#: src/components/deletion.js:282
+msgid "Background deletion"
+msgstr ""
+
+#: src/components/deletion.js:286
+msgid "Processed %1$d of %2$d records."
+msgstr ""
+
+#: src/components/deletion.js:287
+msgid "Deletion progress"
+msgstr ""
+
+#: src/components/deletion.js:288
+msgid "Deletion results"
+msgstr ""
+
+#: src/components/deletion.js:29
+msgid "Stop deletion"
+msgstr ""
+
+#: src/components/deletion.js:291
+msgid "You can leave or reload this page. Deletion continues in the background."
+msgstr ""
+
+#: src/components/deletion.js:292
+msgid "Sync prevention is active for completed records."
+msgstr ""
+
+#: src/components/deletion.js:30
+msgid "Resume deletion"
+msgstr ""
+
+#: src/components/deletion.js:32
+msgid "Dismiss remaining work"
+msgstr ""
+
+#: src/components/deletion.js:33
+msgid "Allow sync again"
+msgstr ""
+
+#: src/components/deletion.js:345
+msgid "Could not refresh deletion progress."
+msgstr ""
+
+#: src/components/deletion.js:36
+msgid "Local #%1$d ↔ Magento #%2$d"
+msgstr ""
+
+#: src/components/deletion.js:381
+msgid "Refresh"
+msgstr ""
+
+#: src/components/deletion.js:382
+msgid "No active sync blocks from finished jobs."
+msgstr ""
+
+#: src/components/deletion.js:398
+msgid "Manage sync blocks"
+msgstr ""
+
+#: src/components/deletion.js:400
+msgid "Record type"
+msgstr ""
+
+#: src/components/deletion.js:51
+#: src/components/imported-products.js:66
+msgid "Delete selected"
+msgstr ""
+
+#: src/components/deletion.js:51
+msgid "Delete"
+msgstr ""
+
+#: src/components/deletion.js:76
+msgid "Unlink selected"
+msgstr ""
+
+#: src/components/deletion.js:77
+msgid "Cancel selected orders"
+msgstr ""
+
+#: src/components/deletion.js:77
+msgid "Start deletion"
+msgstr ""
+
+#: src/components/export-creation-settings.js:109
+#. translators: %d: saved Magento identifier.
+msgid "Saved ID %d (not in loaded choices)"
+msgstr ""
+
+#: src/components/export-creation-settings.js:136
+msgid "New product defaults"
+msgstr ""
+
+#: src/components/export-creation-settings.js:142
+msgid "New product defaults help"
+msgstr ""
+
+#: src/components/export-creation-settings.js:146
+msgid "Defaults for new Magento products; listing overrides take priority."
+msgstr ""
+
+#: src/components/export-creation-settings.js:155
+msgid "Loading Magento choices…"
+msgstr ""
+
+#: src/components/export-creation-settings.js:168
+msgid "Export creation settings"
+msgstr ""
+
+#: src/components/export-creation-settings.js:174
+msgid "Default Magento attribute set"
+msgstr ""
+
+#: src/components/export-creation-settings.js:197
+msgid "Weight mapping"
+msgstr ""
+
+#: src/components/export-creation-settings.js:203
+msgid "Weight mapping help"
+msgstr ""
+
+#: src/components/export-creation-settings.js:208
+#. translators: %s: WooCommerce weight unit.
+msgid "Convert WooCommerce weights (%s) to the selected Magento unit."
+msgstr ""
+
+#: src/components/export-creation-settings.js:217
+msgid "Weight source"
+msgstr ""
+
+#: src/components/export-creation-settings.js:226
+msgid "WooCommerce product weight"
+msgstr ""
+
+#: src/components/export-creation-settings.js:233
+msgid "Enter per product"
+msgstr ""
+
+#: src/components/export-creation-settings.js:245
+msgid "Magento weight unit"
+msgstr ""
+
+#: src/components/export-creation-settings.js:254
+msgid "— Select —"
+msgstr ""
+
+#: src/components/export-creation-settings.js:261
+msgid "Kilograms (kg)"
+msgstr ""
+
+#: src/components/export-creation-settings.js:268
+msgid "Pounds (lbs)"
+msgstr ""
+
+#: src/components/export-creation-settings.js:282
+msgid "Default weight"
+msgstr ""
+
+#: src/components/export-creation-settings.js:295
+msgid ""
+"Optional. Enter a weight in Magento units to use when both the listing and "
+"WooCommerce product weights are empty."
+msgstr ""
+
+#: src/components/export-creation-settings.js:299
+msgid ""
+"Optional. Enter a weight in Magento units to use when the listing weight is "
+"empty."
+msgstr ""
+
+#: src/components/export-creation-settings.js:306
+msgid "Tax class mapping"
+msgstr ""
+
+#: src/components/export-creation-settings.js:312
+msgid "Tax class mapping help"
+msgstr ""
+
+#: src/components/export-creation-settings.js:316
+msgid "Match WooCommerce tax classes to Magento tax classes."
+msgstr ""
+
+#: src/components/export-creation-settings.js:344
+#. translators: %d: tax mapping row number.
+msgid "WooCommerce tax class %d"
+msgstr ""
+
+#: src/components/export-creation-settings.js:364
+#. translators: %d: tax mapping row number.
+msgid "Magento tax class %d"
+msgstr ""
+
+#: src/components/export-creation-settings.js:392
+#. translators: %d: tax mapping row number.
+msgid "Remove tax mapping %d"
+msgstr ""
+
+#: src/components/export-creation-settings.js:448
+msgid "Add tax mapping"
+msgstr ""
+
+#: src/components/export-creation-settings.js:58
+msgid "The account changed. Reload all mappings before choosing defaults."
+msgstr ""
+
+#: src/components/export-creation-settings.js:71
+msgid "Could not load Magento choices."
+msgstr ""
+
+#: src/components/export-job.js:119
+msgid "Could not refresh export progress."
+msgstr ""
+
+#: src/components/export-job.js:155
+msgid "Could not change the export queue. Refresh progress before trying again."
+msgstr ""
+
+#: src/components/export-job.js:175
+msgid ""
+"Export or update all eligible WooCommerce products in the background. "
+"Search and filters do not limit this action."
+msgstr ""
+
+#: src/components/export-job.js:183
+msgid "Loading export settings and progress…"
+msgstr ""
+
+#: src/components/export-job.js:199
+msgid "Verify the connection and save Export Mapping before starting."
+msgstr ""
+
+#: src/components/export-job.js:220
+msgid "Export/update products"
+msgstr ""
+
+#: src/components/export-job.js:229
+msgid "Saving export queue request…"
+msgstr ""
+
+#: src/components/export-job.js:246
+msgid "Confirm export/update products"
+msgstr ""
+
+#: src/components/export-job.js:253
+msgid "Export or update all eligible products in Magento using saved mappings?"
+msgstr ""
+
+#: src/components/export-job.js:259
+msgid ""
+"Prices are not converted. Confirm both stores use matching currency and tax "
+"conventions."
+msgstr ""
+
+#: src/components/export-job.js:277
+msgid "Start export/update"
+msgstr ""
+
+#: src/components/export-job.js:86
+msgid "Could not load export progress."
+msgstr ""
+
+#: src/components/export-products.js:61
+msgid ""
+"Product update queued. Follow export progress above; you can leave this "
+"page."
+msgstr ""
+
+#: src/components/export-products.js:62
+#: src/components/product-export.js:190
+msgid ""
+"Product export queued. Follow export progress above; you can leave this "
+"page."
+msgstr ""
+
+#: src/components/export-products.js:65
+msgid "Could not queue this product for export."
+msgstr ""
+
+#: src/components/export-products.js:85
+msgid "Queuing product…"
+msgstr ""
+
+#: src/components/export-products.js:92
+#: src/components/imported-products.js:327
+msgid "Edit listing"
+msgstr ""
+
+#: src/components/export-row-action.js:11
+msgid ""
+"Verify the connection, save Export Mapping and reload the product list "
+"before exporting."
+msgstr ""
+
+#: src/components/export-row-action.js:19
+msgid "Magento tax class"
+msgstr ""
+
+#: src/components/export-row-action.js:22
+msgid "product weight"
+msgstr ""
+
+#: src/components/export-row-action.js:33
+#. translators: %s: missing export fields.
+msgid "Missing: %s. Complete Edit listing or Export Mapping before exporting."
+msgstr ""
+
+#: src/components/export-row-action.js:8
+msgid "Choose a supported product with a SKU to export."
+msgstr ""
+
+#: src/components/image-settings.js:20
+msgid "Product images"
+msgstr ""
+
+#: src/components/image-settings.js:22
+msgid "Transfer product images"
+msgstr ""
+
+#: src/components/image-settings.js:33
+msgid "Featured images"
+msgstr ""
+
+#: src/components/image-settings.js:42
+msgid "Gallery images"
+msgstr ""
+
+#: src/components/image-settings.js:51
+msgid "Variation images"
+msgstr ""
+
+#: src/components/image-settings.js:62
+msgid ""
+"Transfer selected images in the background; existing manual images are "
+"preserved."
+msgstr ""
+
+#: src/components/image-settings.js:69
+msgid "Exported images may appear in all Magento store views."
+msgstr ""
+
+#: src/components/import-data-table.js:157
+msgid "First page"
+msgstr ""
+
+#: src/components/import-data-table.js:163
+msgid "Previous page"
+msgstr ""
+
+#: src/components/import-data-table.js:177
+msgid "Current page"
+msgstr ""
+
+#: src/components/import-data-table.js:192
+#. translators: %s: total number of pages.
+msgid "of %s"
+msgstr ""
+
+#: src/components/import-data-table.js:201
+msgid "Next page"
+msgstr ""
+
+#: src/components/import-data-table.js:207
+msgid "Last page"
+msgstr ""
+
+#: src/components/import-data-table.js:312
+#. translators: %d: maximum items per page.
+msgid "Up to %d."
+msgstr ""
+
+#: src/components/import-data-table.js:358
+msgid "Columns"
+msgstr ""
+
+#: src/components/import-data-table.js:385
+msgid "Pagination"
+msgstr ""
+
+#: src/components/import-data-table.js:391
+msgid "Number of items per page:"
+msgstr ""
+
+#: src/components/import-data-table.js:420
+msgid "Apply"
+msgstr ""
+
+#: src/components/import-data-table.js:593
+#. translators: %s: number of items.
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/components/import-data-table.js:616
+msgid "Screen Options"
+msgstr ""
+
+#: src/components/import-job-progress.js:10
+#: src/components/media-status.js:57
+msgid "Images pending"
+msgstr ""
+
+#: src/components/import-job-progress.js:11
+#: src/components/media-status.js:57
+msgid "Images incomplete"
+msgstr ""
+
+#: src/components/import-job-progress.js:16
+msgid "Stopping…"
+msgstr ""
+
+#: src/components/import-job-progress.js:19
+msgid "Created"
+msgstr ""
+
+#: src/components/import-job-progress.js:21
+msgid "Recovered"
+msgstr ""
+
+#: src/components/import-job-progress.js:24
+#: src/wizard/index.js:49
+msgid "Done"
+msgstr ""
+
+#: src/components/import-job-progress.js:44
+msgid "Background export progress"
+msgstr ""
+
+#: src/components/import-job-progress.js:44
+msgid "Background import progress"
+msgstr ""
+
+#: src/components/import-job-progress.js:56
+msgid "Background export"
+msgstr ""
+
+#: src/components/import-job-progress.js:56
+msgid "Background import"
+msgstr ""
+
+#: src/components/import-job-progress.js:63
+msgid "Discovering WooCommerce products and processing the queue…"
+msgstr ""
+
+#: src/components/import-job-progress.js:63
+msgid "Discovering Magento pages and processing the queue…"
+msgstr ""
+
+#: src/components/import-job-progress.js:63
+msgid "Discovering Magento products and processing the queue…"
+msgstr ""
+
+#: src/components/import-job-progress.js:64
+#. translators: 1: processed count, 2: total count.
+msgid "Processed %1$d of %2$d pages."
+msgstr ""
+
+#: src/components/import-job-progress.js:64
+#. translators: 1: processed count, 2: total count.
+msgid "Processed %1$d of %2$d products."
+msgstr ""
+
+#: src/components/import-job-progress.js:67
+msgid "Export progress"
+msgstr ""
+
+#: src/components/import-job-progress.js:67
+msgid "Import progress"
+msgstr ""
+
+#: src/components/import-job-progress.js:68
+msgid "Export results"
+msgstr ""
+
+#: src/components/import-job-progress.js:68
+msgid "Import results"
+msgstr ""
+
+#: src/components/import-job-progress.js:71
+msgid ""
+"You can leave or reload this page. Processing continues in the background. "
+"Stop finishes the current page before stopping the queue."
+msgstr ""
+
+#: src/components/import-job-progress.js:71
+msgid "Runs in the background. Stop finishes the current product first."
+msgstr ""
+
+#: src/components/import-job-progress.js:74
+msgid "Stop export"
+msgstr ""
+
+#: src/components/import-job-progress.js:74
+msgid "Stop import"
+msgstr ""
+
+#: src/components/import-job-progress.js:75
+msgid "Resume export"
+msgstr ""
+
+#: src/components/import-job-progress.js:75
+msgid "Resume import"
+msgstr ""
+
+#: src/components/import-job-progress.js:81
+msgid "Export item details"
+msgstr ""
+
+#: src/components/import-job-progress.js:81
+msgid "Import item details"
+msgstr ""
+
+#: src/components/import-job-progress.js:83
+msgid "Page"
+msgstr ""
+
+#: src/components/import-job-progress.js:83
+msgid "Type"
+msgstr ""
+
+#: src/components/import-job-progress.js:83
+msgid "WordPress page"
+msgstr ""
+
+#: src/components/import-job-progress.js:87
+msgid "No pages discovered yet."
+msgstr ""
+
+#: src/components/import-job-progress.js:87
+msgid "No products discovered yet."
+msgstr ""
+
+#: src/components/import-job-progress.js:9
+msgid "Images completed"
+msgstr ""
+
+#: src/components/import-job-progress.js:91
+msgid "Previous results"
+msgstr ""
+
+#: src/components/import-job-progress.js:93
+msgid "Next results"
+msgstr ""
+
+#: src/components/import-job.js:101
+#. translators: %s: Magento product ID.
+msgid ""
+"Import Magento product ID %s into WooCommerce using your saved import "
+"fields?"
+msgstr ""
+
+#: src/components/import-job.js:179
+msgid "Could not load import settings."
+msgstr ""
+
+#: src/components/import-job.js:257
+msgid "Could not refresh import progress. The background job may still be running."
+msgstr ""
+
+#: src/components/import-job.js:306
+msgid "Import product"
+msgstr ""
+
+#: src/components/import-job.js:309
+#. translators: %d: unique product count.
+msgid "Import products (%d)"
+msgstr ""
+
+#: src/components/import-job.js:31
+msgid "Enter up to 50 unique products per import."
+msgstr ""
+
+#: src/components/import-job.js:362
+msgid "Could not change the import job. Refresh progress before trying again."
+msgstr ""
+
+#: src/components/import-job.js:379
+msgid "Import Magento products"
+msgstr ""
+
+#: src/components/import-job.js:385
+msgid "Import Magento products in the background using saved mappings."
+msgstr ""
+
+#: src/components/import-job.js:420
+msgid "Loading import settings…"
+msgstr ""
+
+#: src/components/import-job.js:428
+msgid "Connect Magento and save Import Mapping to begin."
+msgstr ""
+
+#: src/components/import-job.js:43
+msgid "Enter positive whole Magento IDs using the selected separator."
+msgstr ""
+
+#: src/components/import-job.js:455
+msgid "Product import options"
+msgstr ""
+
+#: src/components/import-job.js:462
+msgid "Import method"
+msgstr ""
+
+#: src/components/import-job.js:478
+msgid "Import by SKU"
+msgstr ""
+
+#: src/components/import-job.js:485
+msgid "Import by ID"
+msgstr ""
+
+#: src/components/import-job.js:495
+msgid "Separator"
+msgstr ""
+
+#: src/components/import-job.js:504
+msgid "New line"
+msgstr ""
+
+#: src/components/import-job.js:511
+msgid "Comma (,)"
+msgstr ""
+
+#: src/components/import-job.js:518
+msgid "Semicolon (;)"
+msgstr ""
+
+#: src/components/import-job.js:528
+msgid "Magento product SKU"
+msgstr ""
+
+#: src/components/import-job.js:532
+msgid "Magento product ID"
+msgstr ""
+
+#: src/components/import-job.js:549
+msgid "Enter up to 50 SKUs. Choose a separator that does not appear in your SKUs."
+msgstr ""
+
+#: src/components/import-job.js:553
+msgid "Enter up to 50 Magento product IDs using the selected separator."
+msgstr ""
+
+#: src/components/import-job.js:56
+msgid "Check the separator and enter valid SKUs of up to 191 bytes each."
+msgstr ""
+
+#: src/components/import-job.js:569
+msgid "Duplicate entries will be imported only once."
+msgstr ""
+
+#: src/components/import-job.js:591
+msgid "Confirm product import"
+msgstr ""
+
+#: src/components/import-job.js:606
+msgid "Linked products may be updated using Import Mapping."
+msgstr ""
+
+#: src/components/import-job.js:613
+msgid ""
+"Products in Trash are skipped. Permanently deleted products can be "
+"recreated when creation is enabled."
+msgstr ""
+
+#: src/components/import-job.js:617
+msgid ""
+"This import can restore the linked product from Trash or recreate it if "
+"permanently deleted."
+msgstr ""
+
+#: src/components/import-job.js:627
+msgid "Uses basic Magento stock quantities. Images follow saved settings."
+msgstr ""
+
+#: src/components/import-job.js:676
+msgid "Checking background imports…"
+msgstr ""
+
+#: src/components/import-job.js:70
+msgid "Import all supported Magento products using saved mappings?"
+msgstr ""
+
+#: src/components/import-job.js:78
+#. translators: %d: number of SKUs.
+msgid "Import products for these %d Magento SKUs?"
+msgstr ""
+
+#: src/components/import-job.js:85
+#. translators: %d: number of IDs.
+msgid "Import products for these %d Magento IDs?"
+msgstr ""
+
+#: src/components/import-job.js:94
+#. translators: %s: Magento SKU.
+msgid ""
+"Import SKU “%s” from Magento into WooCommerce using your saved import "
+"fields?"
+msgstr ""
+
+#: src/components/imported-products.js:102
+msgid "Imported products"
+msgstr ""
+
+#: src/components/imported-products.js:105
+msgid "Exported"
+msgstr ""
+
+#: src/components/imported-products.js:109
+msgid "Not exported"
+msgstr ""
+
+#: src/components/imported-products.js:123
+msgid "Direction unknown"
+msgstr ""
+
+#: src/components/imported-products.js:168
+msgid "Could not load products."
+msgstr ""
+
+#: src/components/imported-products.js:198
+msgid "Apply to selected"
+msgstr ""
+
+#: src/components/imported-products.js:205
+msgid "Only linked products can be deleted (%d eligible)."
+msgstr ""
+
+#: src/components/imported-products.js:212
+msgid "Select"
+msgstr ""
+
+#: src/components/imported-products.js:213
+msgid "Select all on this page"
+msgstr ""
+
+#: src/components/imported-products.js:235
+msgid "Price"
+msgstr ""
+
+#: src/components/imported-products.js:244
+msgid "Sync status"
+msgstr ""
+
+#: src/components/imported-products.js:276
+msgid "Last import"
+msgstr ""
+
+#: src/components/imported-products.js:319
+msgid "Update saved import fields and match Magento publication status."
+msgstr ""
+
+#: src/components/imported-products.js:33
+msgid "just now"
+msgstr ""
+
+#: src/components/imported-products.js:333
+msgid "Updating…"
+msgstr ""
+
+#: src/components/imported-products.js:335
+msgid "Import again"
+msgstr ""
+
+#: src/components/imported-products.js:348
+msgid "Queuing…"
+msgstr ""
+
+#: src/components/imported-products.js:365
+#. translators: 1: confirmed imports, 2: historical links without recorded direction.
+msgid "%1$d imported"
+msgstr ""
+
+#: src/components/imported-products.js:37
+#. translators: %d: minutes.
+msgid "%d min ago"
+msgstr ""
+
+#: src/components/imported-products.js:404
+msgid "Search products"
+msgstr ""
+
+#: src/components/imported-products.js:408
+msgid "Search products…"
+msgstr ""
+
+#: src/components/imported-products.js:420
+msgid "Export status"
+msgstr ""
+
+#: src/components/imported-products.js:432
+msgid "All products"
+msgstr ""
+
+#: src/components/imported-products.js:46
+#. translators: %d: hours.
+msgid "%d h ago"
+msgstr ""
+
+#: src/components/imported-products.js:468
+msgid "Updates use saved import fields and match Magento publication status."
+msgstr ""
+
+#: src/components/imported-products.js:471
+msgid "Updates use saved export fields and match WooCommerce publication status."
+msgstr ""
+
+#: src/components/imported-products.js:476
+msgid "Loading products…"
+msgstr ""
+
+#: src/components/imported-products.js:505
+msgid "No products found"
+msgstr ""
+
+#: src/components/imported-products.js:61
+msgid "Bulk action"
+msgstr ""
+
+#: src/components/imported-products.js:65
+msgid "Choose an action"
+msgstr ""
+
+#: src/components/imported-products.js:98
+msgid "WooCommerce products"
+msgstr ""
+
+#: src/components/listing-cache.js:37
+msgid "Magento is temporarily unavailable. Showing previously saved data."
+msgstr ""
+
+#: src/components/listing-cache.js:39
+#. translators: %s: date and time.
+msgid "Last updated %s"
+msgstr ""
+
+#: src/components/listing-cache.js:40
+msgid "Refresh from Magento"
+msgstr ""
+
+#: src/components/media-status.js:37
+msgid "Could not load image status."
+msgstr ""
+
+#: src/components/media-status.js:50
+msgid "Could not change image work."
+msgstr ""
+
+#: src/components/media-status.js:57
+msgid "Images complete"
+msgstr ""
+
+#: src/components/media-status.js:61
+msgid "Image details"
+msgstr ""
+
+#: src/components/media-status.js:63
+msgid "%1$d of %2$d images processed"
+msgstr ""
+
+#: src/components/media-status.js:64
+msgid "Retry images"
+msgstr ""
+
+#: src/components/media-status.js:65
+msgid "Restart images"
+msgstr ""
+
+#: src/components/media-status.js:66
+msgid "Cancel images"
+msgstr ""
+
+#: src/components/media-status.js:68
+msgid "Previous image jobs"
+msgstr ""
+
+#: src/components/media-status.js:69
+msgid "Next image jobs"
+msgstr ""
+
+#: src/components/performance-settings.js:13
+#: src/components/product-category-mapping.js:91
+msgid "Category mapping"
+msgstr ""
+
+#: src/components/performance-settings.js:14
+msgid "Attributes and options"
+msgstr ""
+
+#: src/components/performance-settings.js:15
+msgid "Advanced product fields"
+msgstr ""
+
+#: src/components/performance-settings.js:16
+msgid "MSI sources and stocks"
+msgstr ""
+
+#: src/components/performance-settings.js:17
+msgid "Store views"
+msgstr ""
+
+#: src/components/performance-settings.js:18
+msgid "Attribute sets and tax classes"
+msgstr ""
+
+#: src/components/performance-settings.js:38
+msgid "Connector cache cleared."
+msgstr ""
+
+#: src/components/performance-settings.js:38
+msgid "Cache durations saved."
+msgstr ""
+
+#: src/components/performance-settings.js:48
+msgid "Magento listing cache"
+msgstr ""
+
+#: src/components/performance-settings.js:49
+msgid ""
+"Set how long to reuse each list in minutes. Enter 0 to always load fresh "
+"data. Synchronization and validation always use live data."
+msgstr ""
+
+#: src/components/performance-settings.js:50
+msgid ""
+"These settings apply to all connector accounts. During temporary outages, "
+"lists may be shown for up to 15 minutes after expiry."
+msgstr ""
+
+#: src/components/performance-settings.js:61
+#: src/components/uninstall-settings.js:86
+msgid "Save changes"
+msgstr ""
+
+#: src/components/performance-settings.js:62
+msgid "Clear All Cache"
+msgstr ""
+
+#: src/components/product-category-mapping.js:10
+msgid "WooCommerce"
+msgstr ""
+
+#: src/components/product-category-mapping.js:100
+msgid "Magento category"
+msgstr ""
+
+#: src/components/product-category-mapping.js:107
+msgid "Maps in both directions"
+msgstr ""
+
+#: src/components/product-category-mapping.js:11
+msgid "Magento"
+msgstr ""
+
+#: src/components/product-category-mapping.js:111
+msgid "Remove mapping %d"
+msgstr ""
+
+#: src/components/product-category-mapping.js:114
+msgid ""
+"Select matching hierarchy levels on both sides, or choose to create the "
+"missing category."
+msgstr ""
+
+#: src/components/product-category-mapping.js:117
+msgid "Add mapping"
+msgstr ""
+
+#: src/components/product-category-mapping.js:118
+msgid ""
+"Only mapped categories sync. Missing categories are created when you import "
+"or export a product, with their mapped parents."
+msgstr ""
+
+#: src/components/product-category-mapping.js:18
+msgid "Category #%d (unavailable)"
+msgstr ""
+
+#: src/components/product-category-mapping.js:20
+msgid "+ Create category during sync"
+msgstr ""
+
+#: src/components/product-category-mapping.js:28
+msgid "--Select child category--"
+msgstr ""
+
+#: src/components/product-category-mapping.js:28
+msgid "--Select category--"
+msgstr ""
+
+#: src/components/product-category-mapping.js:34
+msgid "New category name for %s"
+msgstr ""
+
+#: src/components/product-category-mapping.js:36
+msgid "New category name"
+msgstr ""
+
+#: src/components/product-category-mapping.js:50
+msgid "%1$s category, row %2$d, level %3$d"
+msgstr ""
+
+#: src/components/product-category-mapping.js:84
+msgid "Could not load categories."
+msgstr ""
+
+#: src/components/product-category-mapping.js:89
+msgid "Shared product category mapping"
+msgstr ""
+
+#: src/components/product-category-mapping.js:92
+msgid ""
+"One mapping for import and export. Select a parent to choose its child "
+"categories below."
+msgstr ""
+
+#: src/components/product-category-mapping.js:97
+msgid "Loading categories…"
+msgstr ""
+
+#: src/components/product-category-mapping.js:99
+msgid "WooCommerce category"
+msgstr ""
+
+#: src/components/product-export.js:115
+msgid ""
+"The Magento store changed. Close this editor and reopen the product from "
+"the refreshed list."
+msgstr ""
+
+#: src/components/product-export.js:129
+msgid ""
+"Export mappings changed. Close this editor and reopen the product from the "
+"refreshed list."
+msgstr ""
+
+#: src/components/product-export.js:145
+msgid "Could not load export settings."
+msgstr ""
+
+#: src/components/product-export.js:195
+msgid "Export did not finish. Review the Magento product before retrying."
+msgstr ""
+
+#: src/components/product-export.js:215
+msgid ""
+"Export supports physical simple and variable products with SKUs, excluding "
+"downloads."
+msgstr ""
+
+#: src/components/product-export.js:223
+msgid "Listing saved."
+msgstr ""
+
+#: src/components/product-export.js:232
+msgid "Loading export settings…"
+msgstr ""
+
+#: src/components/product-export.js:245
+msgid "Verify the connection and save Export Mapping, then reopen this export form."
+msgstr ""
+
+#: src/components/product-export.js:269
+msgid "Manual product export"
+msgstr ""
+
+#: src/components/product-export.js:275
+msgid "WooCommerce product SKU"
+msgstr ""
+
+#: src/components/product-export.js:289
+msgid "Magento attribute-set ID"
+msgstr ""
+
+#: src/components/product-export.js:300
+msgid "No default configured"
+msgstr ""
+
+#: src/components/product-export.js:313
+msgid "Magento tax-class ID"
+msgstr ""
+
+#: src/components/product-export.js:324
+msgid "No tax mapping"
+msgstr ""
+
+#: src/components/product-export.js:337
+msgid "Each child product uses its own weight and export settings."
+msgstr ""
+
+#: src/components/product-export.js:340
+msgid "Product weight in Magento units"
+msgstr ""
+
+#: src/components/product-export.js:351
+msgid "No inherited weight"
+msgstr ""
+
+#: src/components/product-export.js:366
+msgid ""
+"To export this product, fill in the fields without defaults or configure "
+"them in Export Mapping."
+msgstr ""
+
+#: src/components/product-export.js:387
+msgid "Save listing"
+msgstr ""
+
+#: src/components/product-export.js:404
+msgid "Export product"
+msgstr ""
+
+#: src/components/product-export.js:427
+msgid "Queuing product export…"
+msgstr ""
+
+#: src/components/product-export.js:438
+#. translators: %d: Magento product ID.
+msgid ""
+"Created Magento product #%d. Review its publication status, tax class, "
+"weight, inventory and website assignment in Magento."
+msgstr ""
+
+#: src/components/product-export.js:446
+#. translators: %d: Magento product ID.
+msgid "Updated linked Magento product #%d."
+msgstr ""
+
+#: src/components/product-export.js:453
+msgid ""
+"Recovered the confirmed export link without another Magento write. Export "
+"again to apply current fields."
+msgstr ""
+
+#: src/components/product-export.js:91
+msgid "Could not save listing."
+msgstr ""
+
+#: src/components/product-store-scope.js:21
+msgid "The connected store changed. Reload Mapping."
+msgstr ""
+
+#: src/components/product-store-scope.js:25
+msgid "Could not load Magento store views."
+msgstr ""
+
+#: src/components/product-store-scope.js:41
+#. translators: %s: Magento store view.
+msgid "%s — connected view"
+msgstr ""
+
+#: src/components/product-store-scope.js:42
+msgid "Connected store view"
+msgstr ""
+
+#: src/components/product-store-scope.js:44
+msgid "All Store Views"
+msgstr ""
+
+#: src/components/product-store-scope.js:50
+msgid "Connect Magento in Account to choose a store view."
+msgstr ""
+
+#: src/components/product-store-scope.js:53
+msgid "Read shared product values without store view overrides."
+msgstr ""
+
+#: src/components/product-store-scope.js:54
+msgid ""
+"Write shared product values. Store views with their own overrides may still "
+"show different values."
+msgstr ""
+
+#: src/components/product-store-scope.js:56
+msgid "Read product values from this view, including inherited defaults."
+msgstr ""
+
+#: src/components/product-store-scope.js:57
+msgid "Write product values to this view. Magento controls which fields are shared."
+msgstr ""
+
+#: src/components/product-store-scope.js:60
+msgid "Import Store Scope"
+msgstr ""
+
+#: src/components/product-store-scope.js:60
+msgid "Export Store Scope"
+msgstr ""
+
+#: src/components/product-store-scope.js:65
+msgid "Loading store views…"
+msgstr ""
+
+#: src/components/product-store-scope.js:67
+msgid "This saved view is unavailable. Choose an active view before syncing."
+msgstr ""
+
+#: src/components/product-store-scope.js:68
+msgid "Reload store views"
+msgstr ""
+
+#: src/components/publication-settings.js:10
+msgid "Product status"
+msgstr ""
+
+#: src/components/publication-settings.js:13
+msgid "New product publication status"
+msgstr ""
+
+#: src/components/publication-settings.js:17
+msgid "Create for review (default)"
+msgstr ""
+
+#: src/components/publication-settings.js:18
+msgid "Match source status"
+msgstr ""
+
+#: src/components/publication-settings.js:21
+msgid "Save as drafts or match Magento status."
+msgstr ""
+
+#: src/components/publication-settings.js:22
+msgid "Create disabled products or match WooCommerce status."
+msgstr ""
+
+#: src/components/publication-settings.js:26
+msgid "Update publication status during synchronization"
+msgstr ""
+
+#: src/components/publication-settings.js:29
+msgid "Turn on to match source status; off to keep current status."
+msgstr ""
+
+#: src/components/publication-summary.js:10
+msgid ""
+"New products: enabled Magento products will be published in WooCommerce; "
+"disabled products become drafts."
+msgstr ""
+
+#: src/components/publication-summary.js:11
+msgid "New products will be created as WooCommerce drafts for review."
+msgstr ""
+
+#: src/components/publication-summary.js:13
+msgid ""
+"New products: published WooCommerce products will be enabled in Magento; "
+"other supported publication statuses become disabled."
+msgstr ""
+
+#: src/components/publication-summary.js:14
+msgid "New Magento products will be disabled for review."
+msgstr ""
+
+#: src/components/publication-summary.js:17
+msgid ""
+"Existing linked products will match the source publication status and may "
+"be published or unpublished."
+msgstr ""
+
+#: src/components/publication-summary.js:18
+msgid "Existing linked products will keep their destination publication status."
+msgstr ""
+
+#: src/components/queue-results.js:20
+msgid "Show all results"
+msgstr ""
+
+#: src/components/queue-results.js:30
+msgid "Processing this record."
+msgstr ""
+
+#: src/components/queue-results.js:31
+msgid "Images pending."
+msgstr ""
+
+#: src/components/queue-results.js:33
+msgid "Image transfer incomplete."
+msgstr ""
+
+#: src/components/queue-results.js:60
+msgid "The queue has changed. Refresh the log."
+msgstr ""
+
+#: src/components/recent-activity.js:11
+msgid "Recent activity"
+msgstr ""
+
+#: src/components/recent-activity.js:20
+msgid "All logs"
+msgstr ""
+
+#: src/components/recent-activity.js:38
+msgid "Error code:"
+msgstr ""
+
+#: src/components/recent-activity.js:48
+msgid "No activity yet. Entries appear after products are imported or exported."
+msgstr ""
+
+#: src/components/sync-settings.js:127
+msgid "Store changed. Review settings and mappings before synchronizing products."
+msgstr ""
+
+#: src/components/sync-settings.js:136
+msgid "Product synchronization"
+msgstr ""
+
+#: src/components/sync-settings.js:145
+msgid "Allow new products"
+msgstr ""
+
+#: src/components/sync-settings.js:160
+msgid "Allow updates to existing products"
+msgstr ""
+
+#: src/components/sync-settings.js:98
+msgid "Settings saved."
+msgstr ""
+
+#: src/components/tag-settings.js:10
+msgid ""
+"Match Magento’s tags attribute with WooCommerce tags. Existing tags are "
+"preserved."
+msgstr ""
+
+#: src/components/tag-settings.js:7
+msgid "Product tags"
+msgstr ""
+
+#: src/components/tag-settings.js:8
+msgid "Synchronize product tags"
+msgstr ""
+
+#: src/components/uninstall-settings.js:34
+msgid "Uninstall preference saved."
+msgstr ""
+
+#: src/components/uninstall-settings.js:50
+msgid "Data on uninstall"
+msgstr ""
+
+#: src/components/uninstall-settings.js:56
+msgid ""
+"By default, WordPress keeps your connector data for reinstallation. "
+"Deactivating the plugin always keeps your data."
+msgstr ""
+
+#: src/components/uninstall-settings.js:63
+msgid "Permanently remove connector data from this site when I delete the plugin"
+msgstr ""
+
+#: src/components/uninstall-settings.js:67
+msgid ""
+"This removes the Lite credentials, settings, links, sync blocks, logs and "
+"jobs, including shared history used by Pro. Store content, media files and "
+"separate Pro storage are kept. Reconnecting may create duplicates."
+msgstr ""
+
+#: src/wizard/index.js:103
+msgid "Setup progress"
+msgstr ""
+
+#: src/wizard/index.js:137
+msgid "Exit"
+msgstr ""
+
+#: src/wizard/index.js:144
+msgid "Loading your connection…"
+msgstr ""
+
+#: src/wizard/index.js:16
+msgid "Welcome"
+msgstr ""
+
+#: src/wizard/index.js:17
+msgid "Let's connect your store"
+msgstr ""
+
+#: src/wizard/index.js:21
+msgid ""
+"Connect your Magento store with WooCommerce using a securely saved "
+"integration."
+msgstr ""
+
+#: src/wizard/index.js:247
+msgid ""
+"You need Magento admin access. You can save a draft and add credentials "
+"later."
+msgstr ""
+
+#: src/wizard/index.js:255
+msgid "Connect"
+msgstr ""
+
+#: src/wizard/index.js:261
+msgid "Add your Magento store URL and store-view code. Lite supports one store."
+msgstr ""
+
+#: src/wizard/index.js:269
+msgid "Authorize & validate"
+msgstr ""
+
+#: src/wizard/index.js:275
+msgid "Add your integration credentials; we check the connection right away."
+msgstr ""
+
+#: src/wizard/index.js:28
+msgid "Add your Magento store"
+msgstr ""
+
+#: src/wizard/index.js:283
+msgid "Ready"
+msgstr ""
+
+#: src/wizard/index.js:289
+msgid ""
+"Review your connection summary and open the dashboard to configure "
+"synchronization."
+msgstr ""
+
+#: src/wizard/index.js:315
+msgid ""
+"In Magento Admin, open System → Extensions → Integrations. Add an "
+"integration with permission to read store views and catalog products, save "
+"it, and activate it. Copy all four credentials below."
+msgstr ""
+
+#: src/wizard/index.js:32
+msgid ""
+"Enter the public HTTPS root URL and the exact store-view code. Lite "
+"supports one store connection."
+msgstr ""
+
+#: src/wizard/index.js:353
+msgid "Magento store:"
+msgstr ""
+
+#: src/wizard/index.js:362
+msgid "Store view:"
+msgstr ""
+
+#: src/wizard/index.js:372
+msgid ""
+"Connection setup does not start an import. Review Settings and Mapping, "
+"then use the Products tab to import or export products."
+msgstr ""
+
+#: src/wizard/index.js:38
+msgid "Authorize"
+msgstr ""
+
+#: src/wizard/index.js:381
+msgid "Checking connection…"
+msgstr ""
+
+#: src/wizard/index.js:39
+msgid "Authorize your integration"
+msgstr ""
+
+#: src/wizard/index.js:399
+msgid "Skip setup"
+msgstr ""
+
+#: src/wizard/index.js:408
+msgid "Let's go →"
+msgstr ""
+
+#: src/wizard/index.js:421
+msgid "Back"
+msgstr ""
+
+#: src/wizard/index.js:43
+msgid ""
+"Enter your integration credentials, then save and verify access to your "
+"store view and product catalog."
+msgstr ""
+
+#: src/wizard/index.js:435
+msgid "Go to dashboard"
+msgstr ""
+
+#: src/wizard/index.js:450
+msgid "User guide"
+msgstr ""
+
+#: src/wizard/index.js:454
+msgid "Get support"
+msgstr ""
+
+#: src/wizard/index.js:463
+msgid ""
+"Start with your public HTTPS Magento URL and store-view code. Save these "
+"details, then create and activate an integration in Magento Admin under "
+"System → Extensions → Integrations. Enter all four credentials and verify "
+"your connection."
+msgstr ""
+
+#: src/wizard/index.js:467
+msgid ""
+"For connection issues, check your Magento integration permissions and "
+"store-view code with your store administrator. Never share integration "
+"secrets in a support request."
+msgstr ""
+
+#: src/wizard/index.js:476
+msgid "Close"
+msgstr ""
+
+#: src/wizard/index.js:50
+msgid "Your connection is ready"
+msgstr ""
+
+#: src/wizard/index.js:54
+msgid ""
+"Your integration passed its store-view and catalog-read checks. Manage or "
+"disconnect it at any time."
+msgstr ""

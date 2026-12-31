@@ -1,0 +1,29 @@
+.wkmc-delete-review { max-width: 560px; overflow-wrap: anywhere; }
+.wkmc-delete-center {
+	min-width: 0;
+	max-width: 1080px;
+	overflow-wrap: anywhere;
+	details {
+		background: #fff;
+		border: 1px solid #dcdcde;
+		border-radius: 6px;
+		margin: 12px 0;
+		padding: 16px;
+	}
+	summary { cursor: pointer; font-weight: 600; font-size: 15px; }
+	progress { width: 100%; }
+	.components-base-control { margin: 0; }
+	.components-base-control__field { margin: 0; }
+	.wkmc-delete-row {
+		flex-wrap: wrap;
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+		gap: 16px;
+		padding: 10px 0;
+		border-bottom: 1px solid #eee;
+	}
+}
+.wkmc-delete-center, .wkmc-delete-review {
+	.wkmc-form-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 12px; margin: 14px 0; }
+}

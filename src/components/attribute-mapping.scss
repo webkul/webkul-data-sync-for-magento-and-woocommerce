@@ -1,0 +1,17 @@
+.wkmc-attribute-mapping {
+	.wkmc-attribute-pair { min-width: 0; }
+	.wkmc-category-pair-grid > .components-base-control { min-width: 0; margin-bottom: 0; }
+	.wkmc-category-pair-grid > .wkmc-category-number,
+	.wkmc-category-pair-grid > .wkmc-category-link,
+	.wkmc-category-pair-grid > .wkmc-category-remove { margin-top: 28px; }
+	.wkmc-attribute-options { margin: 16px 0; }
+}
+@media (max-width: 960px) {
+	.wkmc-attribute-mapping {
+		.wkmc-category-pair-grid > .wkmc-category-number,
+		.wkmc-category-pair-grid > .wkmc-category-link,
+		.wkmc-category-pair-grid > .wkmc-category-remove { margin-top: 0; }
+		.wkmc-attribute-options > span:first-child { display: none; }
+		.wkmc-attribute-options { padding-top: 16px; border-top: 1px solid #dcdcde; }
+	}
+}
